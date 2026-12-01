@@ -738,7 +738,7 @@
       "combined_score": 0.3056,
       "ret_945_close": 0.0,
       "ret_1d": 0.0,
-      "ret_3d": null
+      "ret_3d": -4.796
     },
     {
       "symbol": "MAGA",
@@ -769,7 +769,7 @@
       "combined_score": 0.1528,
       "ret_945_close": null,
       "ret_1d": 0.0,
-      "ret_3d": null
+      "ret_3d": 0.0
     },
     {
       "symbol": "MEDS",
@@ -1616,5 +1616,5 @@
     }
   ],
   "scored_at": "2026-11-23T16:10:04-05:00",
-  "backfilled_at": "2026-11-27T16:10:05-05:00"
+  "backfilled_at": "2026-12-01T15:38:27-05:00"
 }
