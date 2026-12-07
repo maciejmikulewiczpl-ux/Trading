@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated": "2026-12-06T08:17:00-05:00",
+  "date": "2026-12-07",
+  "generated": "2026-12-07T08:17:04-05:00",
   "probs_asof": "2026-06-30",
   "surge_pct": 0.3,
   "fwd_days": 10,
@@ -35,7 +35,7 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.7x, coiled near range-top, +42% 5d, 33% short",
-      "days_to_catalyst": 112,
+      "days_to_catalyst": 111,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -63,7 +63,7 @@
       "conviction": "MED",
       "stop": 0.83,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~112d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~111d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -86,7 +86,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +4% 5d, 14% short",
-      "days_to_catalyst": 96,
+      "days_to_catalyst": 95,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-03-05",
       "cat_quality": "phase2",
@@ -114,7 +114,7 @@
       "conviction": "MED",
       "stop": 42.69,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~96d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-05 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~95d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-05 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 13.9,
@@ -137,7 +137,7 @@
       "p_up": 0.0911,
       "p_down": 0.0318,
       "why": "coiled near range-top, +10% 5d, 9% short",
-      "days_to_catalyst": 112,
+      "days_to_catalyst": 111,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -165,7 +165,7 @@
       "conviction": "MED",
       "stop": 17.31,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~112d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~111d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 78.2,
@@ -188,7 +188,7 @@
       "p_up": 0.0911,
       "p_down": 0.0318,
       "why": "coiled near range-top, +12% 5d, 27% short",
-      "days_to_catalyst": 115,
+      "days_to_catalyst": 114,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-24",
       "cat_quality": "phase2",
@@ -216,7 +216,7 @@
       "conviction": "MED",
       "stop": 20.9,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~115d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-24 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~114d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-24 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -239,7 +239,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +4% 5d, 16% short",
-      "days_to_catalyst": 84,
+      "days_to_catalyst": 83,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-02-21",
       "cat_quality": "phase2",
@@ -262,7 +262,7 @@
       "conviction": "MED",
       "stop": 271.63,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~84d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~83d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 16.5,
@@ -285,7 +285,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, 13% short",
-      "days_to_catalyst": 53,
+      "days_to_catalyst": 52,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-01-21",
       "cat_quality": "phase2",
@@ -313,7 +313,7 @@
       "conviction": "MED",
       "stop": 81.68,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~53d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-01-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~52d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-01-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 29.3,
@@ -336,7 +336,7 @@
       "p_up": 0.0911,
       "p_down": 0.0318,
       "why": "coiled near range-top, +12% 5d, 10% short",
-      "days_to_catalyst": 112,
+      "days_to_catalyst": 111,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -364,7 +364,7 @@
       "conviction": "MED",
       "stop": 29.99,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~112d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~111d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 48.5,
@@ -387,7 +387,7 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.8x, coiled near range-top, +8% 5d, 14% short",
-      "days_to_catalyst": 112,
+      "days_to_catalyst": 111,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -410,7 +410,7 @@
       "conviction": "MED",
       "stop": 17.13,
       "trail_pct": 28,
-      "structure": "Phase 3 ~112d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
+      "structure": "Phase 3 ~111d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     }
   ],
   "heat": [
@@ -532,7 +532,7 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.7x, coiled near range-top, +42% 5d, 33% short",
-      "days_to_catalyst": 112,
+      "days_to_catalyst": 111,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -560,7 +560,7 @@
       "conviction": "MED",
       "stop": 0.83,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~112d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~111d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 15.0,
@@ -618,7 +618,7 @@
       "p_up": 0.031,
       "p_down": 0.0097,
       "why": "+9% 5d, 15% short",
-      "days_to_catalyst": 53,
+      "days_to_catalyst": 52,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -641,7 +641,7 @@
       "conviction": "MED",
       "stop": 294.32,
       "trail_pct": 28,
-      "structure": "Phase 3 ~53d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
+      "structure": "Phase 3 ~52d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     },
     {
       "cash_runway_months": null,
@@ -664,26 +664,21 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.7x, coiled near range-top, +14% 5d, 4% short",
-      "days_to_catalyst": 58,
-      "nearest_phase": "PHASE1",
+      "days_to_catalyst": null,
+      "nearest_phase": null,
       "exit_by": null,
-      "cat_quality": "phase1_weak",
+      "cat_quality": null,
       "platform": false,
       "catalysts": [
         {
-          "date": "2027-02-02",
+          "date": "2028-06-19",
           "phase": "PHASE1",
-          "title": "A Study to Learn More About the Safety of BIIB"
+          "title": "A Study to Learn More About the Safety of a Si"
         },
         {
-          "date": "2028-01-31",
-          "phase": "PHASE2",
-          "title": "A Study to Learn About The Effects of Felzarta"
-        },
-        {
-          "date": "2028-08-13",
-          "phase": "PHASE2",
-          "title": "A Study to Learn About the Effects of Felzarta"
+          "date": "2032-05-03",
+          "phase": "PHASE3",
+          "title": "A Study to Learn More About the Long-Term Safe"
         }
       ],
       "insider_buys": 0,
@@ -692,7 +687,7 @@
       "conviction": "LOW",
       "stop": 226.16,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~58d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "no near-term Phase-2 catalyst - momentum/heat play only (higher uncertainty)."
     },
     {
       "cash_runway_months": null,
@@ -750,7 +745,7 @@
       "p_up": 0.0911,
       "p_down": 0.0318,
       "why": "coiled near range-top, +12% 5d, 10% short",
-      "days_to_catalyst": 112,
+      "days_to_catalyst": 111,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -778,7 +773,7 @@
       "conviction": "MED",
       "stop": 29.99,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~112d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~111d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     }
   ]
 }
