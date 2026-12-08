@@ -124,3 +124,4 @@ entry_date,exit_date,symbol,entry_px,exit_px,ret_pct,days,exit_reason
 2026-12-01,2026-12-04,KO,94.01,95.71,1.81,3,bounce
 2026-12-01,2026-12-04,ABBV,284.76,289.35,1.61,3,bounce
 2026-12-03,2026-12-07,AAPL,346.83,349.41,0.74,2,bounce
+2026-12-01,2026-12-08,MSFT,475.29,476.97,0.35,5,bounce
