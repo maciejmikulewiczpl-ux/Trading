@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T08:17:44-05:00",
+  "date": "2026-12-14",
+  "generated": "2026-12-14T08:17:15-05:00",
   "probs_asof": "2026-06-30",
   "surge_pct": 0.3,
   "fwd_days": 10,
@@ -14,6 +14,57 @@
     2000000000.0
   ],
   "setups": [
+    {
+      "cash_runway_months": 12.1,
+      "dilution_risk": false,
+      "symbol": "VNDA",
+      "name": "Vanda Pharmaceuticals Inc.",
+      "price": 5.82,
+      "heat": 0.95,
+      "setup": 0.36,
+      "near_high": 0.879,
+      "extended": false,
+      "pos_in_range": 1.0,
+      "tightness": 0.583,
+      "market_cap": 351945228.72065306,
+      "in_band": true,
+      "dollar_vol": 14512869.0,
+      "liquid": true,
+      "short_pct": 0.14729999,
+      "bucket_label": "vol>=2x & +10%/5d",
+      "p_up": 0.1546,
+      "p_down": 0.0461,
+      "why": "vol building 2.7x, +34% 5d, 15% short",
+      "days_to_catalyst": 104,
+      "nearest_phase": "PHASE1,PHASE2",
+      "exit_by": "2027-03-21",
+      "cat_quality": "phase2",
+      "platform": false,
+      "catalysts": [
+        {
+          "date": "2027-03",
+          "phase": "PHASE1,PHASE2",
+          "title": "Treatment of Charcot-Marie-Tooth Disease, Axon"
+        },
+        {
+          "date": "2027-09-30",
+          "phase": "PHASE3",
+          "title": "Motion Delos: An Open Label Safety and Efficac"
+        },
+        {
+          "date": "2027-11",
+          "phase": "PHASE3",
+          "title": "Randomized Withdrawal Study in Patients With S"
+        }
+      ],
+      "insider_buys": 3,
+      "insider_usd": 38094.0,
+      "insider_recent": "2026-11-05",
+      "conviction": "HIGH",
+      "stop": 4.37,
+      "trail_pct": 28,
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~104d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+    },
     {
       "cash_runway_months": 73.4,
       "dilution_risk": false,
@@ -35,7 +86,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +4% 5d, 16% short",
-      "days_to_catalyst": 105,
+      "days_to_catalyst": 104,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -63,7 +114,7 @@
       "conviction": "HIGH",
       "stop": 353.83,
       "trail_pct": 28,
-      "structure": "Phase 3 ~105d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
+      "structure": "Phase 3 ~104d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     },
     {
       "cash_runway_months": 13.9,
@@ -86,7 +137,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, 9% short",
-      "days_to_catalyst": 105,
+      "days_to_catalyst": 104,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -114,7 +165,7 @@
       "conviction": "MED",
       "stop": 17.07,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~105d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~104d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -137,7 +188,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, 16% short",
-      "days_to_catalyst": 77,
+      "days_to_catalyst": 76,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-02-21",
       "cat_quality": "phase2",
@@ -160,7 +211,7 @@
       "conviction": "MED",
       "stop": 264.77,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~77d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~76d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 16.5,
@@ -183,7 +234,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, 14% short",
-      "days_to_catalyst": 46,
+      "days_to_catalyst": 45,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-01-21",
       "cat_quality": "phase2",
@@ -211,7 +262,7 @@
       "conviction": "MED",
       "stop": 81.47,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~46d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-01-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~45d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-01-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 48.5,
@@ -234,7 +285,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +5% 5d, 14% short",
-      "days_to_catalyst": 105,
+      "days_to_catalyst": 104,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -257,58 +308,7 @@
       "conviction": "MED",
       "stop": 17.97,
       "trail_pct": 28,
-      "structure": "Phase 3 ~105d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
-    },
-    {
-      "cash_runway_months": 12.1,
-      "dilution_risk": false,
-      "symbol": "VNDA",
-      "name": "Vanda Pharmaceuticals Inc.",
-      "price": 5.82,
-      "heat": 0.95,
-      "setup": 0.36,
-      "near_high": 0.879,
-      "extended": false,
-      "pos_in_range": 1.0,
-      "tightness": 0.583,
-      "market_cap": 351945228.72065306,
-      "in_band": true,
-      "dollar_vol": 14512869.0,
-      "liquid": true,
-      "short_pct": 0.14729999,
-      "bucket_label": "vol>=2x & +10%/5d",
-      "p_up": 0.1546,
-      "p_down": 0.0461,
-      "why": "vol building 2.7x, +34% 5d, 15% short",
-      "days_to_catalyst": null,
-      "nearest_phase": null,
-      "exit_by": null,
-      "cat_quality": null,
-      "platform": false,
-      "catalysts": [
-        {
-          "date": "2027-09-30",
-          "phase": "PHASE3",
-          "title": "Motion Delos: An Open Label Safety and Efficac"
-        },
-        {
-          "date": "2027-11",
-          "phase": "PHASE3",
-          "title": "Evaluating the Effects of Tasimelteon vs. Plac"
-        },
-        {
-          "date": "2027-12",
-          "phase": "PHASE1",
-          "title": "Tolerability Study of Trichostatin A In Subjec"
-        }
-      ],
-      "insider_buys": 3,
-      "insider_usd": 38094.0,
-      "insider_recent": "2026-11-05",
-      "conviction": "MED",
-      "stop": 4.37,
-      "trail_pct": 28,
-      "structure": "no near-term Phase-2 catalyst - momentum/heat play only (higher uncertainty)."
+      "structure": "Phase 3 ~104d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     },
     {
       "cash_runway_months": 24.1,
@@ -382,7 +382,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "9% short",
-      "days_to_catalyst": 46,
+      "days_to_catalyst": 45,
       "nearest_phase": "PHASE1",
       "exit_by": null,
       "cat_quality": "phase1_weak",
@@ -410,7 +410,7 @@
       "conviction": "MED",
       "stop": 114.79,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~46d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "Phase 1 only ~45d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     }
   ],
   "heat": [
@@ -435,12 +435,17 @@
       "p_up": 0.1546,
       "p_down": 0.0461,
       "why": "vol building 2.7x, +34% 5d, 15% short",
-      "days_to_catalyst": null,
-      "nearest_phase": null,
-      "exit_by": null,
-      "cat_quality": null,
+      "days_to_catalyst": 104,
+      "nearest_phase": "PHASE1,PHASE2",
+      "exit_by": "2027-03-21",
+      "cat_quality": "phase2",
       "platform": false,
       "catalysts": [
+        {
+          "date": "2027-03",
+          "phase": "PHASE1,PHASE2",
+          "title": "Treatment of Charcot-Marie-Tooth Disease, Axon"
+        },
         {
           "date": "2027-09-30",
           "phase": "PHASE3",
@@ -449,21 +454,16 @@
         {
           "date": "2027-11",
           "phase": "PHASE3",
-          "title": "Evaluating the Effects of Tasimelteon vs. Plac"
-        },
-        {
-          "date": "2027-12",
-          "phase": "PHASE1",
-          "title": "Tolerability Study of Trichostatin A In Subjec"
+          "title": "Randomized Withdrawal Study in Patients With S"
         }
       ],
       "insider_buys": 3,
       "insider_usd": 38094.0,
       "insider_recent": "2026-11-05",
-      "conviction": "MED",
+      "conviction": "HIGH",
       "stop": 4.37,
       "trail_pct": 28,
-      "structure": "no near-term Phase-2 catalyst - momentum/heat play only (higher uncertainty)."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~104d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 24.9,
@@ -618,7 +618,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "9% short",
-      "days_to_catalyst": 46,
+      "days_to_catalyst": 45,
       "nearest_phase": "PHASE1",
       "exit_by": null,
       "cat_quality": "phase1_weak",
@@ -646,7 +646,7 @@
       "conviction": "MED",
       "stop": 114.79,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~46d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "Phase 1 only ~45d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     },
     {
       "cash_runway_months": null,
@@ -716,14 +716,14 @@
           "title": "A Study to Evaluate the Efficacy and Safety of"
         },
         {
+          "date": "2027-05",
+          "phase": "PHASE3",
+          "title": "A Study to Evaluate the Efficacy and Safety of"
+        },
+        {
           "date": "2027-07",
           "phase": "PHASE2",
           "title": "A Study to Evaluate Safety and Efficacy of ALK"
-        },
-        {
-          "date": "2027-09",
-          "phase": "PHASE3",
-          "title": "Long-term Safety Extension Study of OLZ/SAM in"
         }
       ],
       "insider_buys": 0,
@@ -755,7 +755,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "25% short",
-      "days_to_catalyst": 138,
+      "days_to_catalyst": 137,
       "nearest_phase": "PHASE1",
       "exit_by": null,
       "cat_quality": "phase1_weak",
@@ -783,7 +783,7 @@
       "conviction": "LOW",
       "stop": 14.48,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~138d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "Phase 1 only ~137d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     }
   ]
 }
