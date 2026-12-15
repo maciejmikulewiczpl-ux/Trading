@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-15",
+  "logged_at": "2026-12-15T12:32:21-05:00",
+  "recs": [
+    {
+      "symbol": "ORCL",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.6,
+      "reason": "Fiscal Q2 beat + strong Q3 cloud guide intact; stock up ~9.8% midday. A few analysts trimmed price targets post-print but no new material negative and no fresh SEC filing since the morning. Hold (no new catalyst).",
+      "sources": [
+        "websearch",
+        "edgar"
+      ],
+      "px_at_reeval": 109.61,
+      "upl_pct_at_reeval": 1.57
+    },
+    {
+      "symbol": "KOD",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.6,
+      "reason": "Phase 3 PEAK win intact, at a 52-wk high. Checked EDGAR: NO fresh offering/424B5 today (latest filing is a 12-11 8-K; the proposed-public-offering press release dates to Dec-2025, not today; S-3ASR shelf from 10-20 is normal capacity, not an active raise). No dilution or reversal, so hold.",
+      "sources": [
+        "websearch",
+        "edgar"
+      ],
+      "px_at_reeval": 127.89,
+      "upl_pct_at_reeval": 0.79
+    }
+  ]
+}
