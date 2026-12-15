@@ -20,7 +20,8 @@
       "earnings_day": true,
       "theme": "cloud-ai",
       "control": false,
-      "gap_pct": 10.11
+      "gap_pct": 10.11,
+      "ret_945_close": 1.101
     },
     {
       "symbol": "KOD",
@@ -39,7 +40,8 @@
       "earnings_day": false,
       "theme": "biotech-phase3",
       "control": false,
-      "gap_pct": 9.13
+      "gap_pct": 9.13,
+      "ret_945_close": -0.789
     },
     {
       "symbol": "ABSI",
@@ -58,7 +60,8 @@
       "earnings_day": false,
       "theme": "biotech-data",
       "control": false,
-      "gap_pct": -33.07
+      "gap_pct": -33.07,
+      "ret_945_close": -15.896
     },
     {
       "symbol": "OKLO",
@@ -76,7 +79,8 @@
       "earnings_day": false,
       "theme": "nuclear-ai-power",
       "control": false,
-      "gap_pct": -3.61
+      "gap_pct": -3.61,
+      "ret_945_close": 2.496
     },
     {
       "symbol": "KODK",
@@ -92,7 +96,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 3.38
+      "gap_pct": 3.38,
+      "ret_945_close": -1.921
     },
     {
       "symbol": "BB",
@@ -108,7 +113,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 3.28
+      "gap_pct": 3.28,
+      "ret_945_close": 2.61
     },
     {
       "symbol": "PFE",
@@ -124,7 +130,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -3.15
+      "gap_pct": -3.15,
+      "ret_945_close": -1.589
     },
     {
       "symbol": "RDDT",
@@ -140,7 +147,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -4.87
+      "gap_pct": -4.87,
+      "ret_945_close": 7.438
     },
     {
       "symbol": "PSQL",
@@ -156,7 +164,9 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -3.85
+      "gap_pct": -3.85,
+      "ret_945_close": 8.645
     }
-  ]
+  ],
+  "outcomes_at": "2026-12-15T16:05:05-05:00"
 }
