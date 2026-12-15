@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-15",
+  "logged_at": "2026-12-15T09:39:02-05:00",
+  "picks": [
+    {
+      "symbol": "ORCL",
+      "signal": 1,
+      "confidence": 0.55,
+      "reason": "Fiscal Q2 beat: rev $22.09B (+38%), cloud infra +146%, adj EPS $2.04 vs $1.89 est; strong Q3 guide (rev +36-40%, cloud +75-81%) + $42B new cloud contracts; ~+10% gap. Mega-cap clean beat+guide-raise on a stock down ~50% YTD = room to run, though negative FCF / heavy capex is the standing bear overhang.",
+      "sources": [
+        "websearch",
+        "stocktwits",
+        "reddit"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": null,
+      "reddit_rank": 2,
+      "earnings_day": true,
+      "theme": "cloud-ai",
+      "control": false,
+      "gap_pct": 10.11
+    },
+    {
+      "symbol": "KOD",
+      "signal": 1,
+      "confidence": 0.45,
+      "reason": "Phase 3 PEAK study of Keyzelody (KSI-101) MET primary + key secondary endpoints in macular-edema-secondary-to-inflammation; fourth major Phase 3 win of 2026; ~+9-14% pm to a 5-yr high, 5th straight up session. Clean positive binary that HIT + momentum; big-gapper fade risk = moderate conf.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "biotech-phase3",
+      "control": false,
+      "gap_pct": 9.13
+    },
+    {
+      "symbol": "ABSI",
+      "signal": -1,
+      "confidence": 0.3,
+      "reason": "Phase 1/2a HEADLINE hair-loss data (ABS-201) was POSITIVE (placebo-adj +30.6 hairs/cm2 non-vellus) but SOLD on valuation; jumped +76% pre-open then whipsawed to ~-33/-40%. Sell-the-news continuation lean, but a -33% micro-cap biotech from 9:45 carries violent bounce risk -> low conf. Logged only; not traded (signal<0).",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "biotech-data",
+      "control": false,
+      "gap_pct": -33.07
+    },
+    {
+      "symbol": "OKLO",
+      "signal": 0,
+      "confidence": 0.25,
+      "reason": "Nuclear/AI-datacenter-power name down ~-3.6% with no own dated catalyst found; AI-power complex risk-off = crowding, not direction.",
+      "sources": [
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "nuclear-ai-power",
+      "control": false,
+      "gap_pct": -3.61
+    },
+    {
+      "symbol": "KODK",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper (control)",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 3.38
+    },
+    {
+      "symbol": "BB",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper (control)",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 3.28
+    },
+    {
+      "symbol": "PFE",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper (control)",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -3.15
+    },
+    {
+      "symbol": "RDDT",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper (control)",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -4.87
+    },
+    {
+      "symbol": "PSQL",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper (control)",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -3.85
+    }
+  ]
+}
