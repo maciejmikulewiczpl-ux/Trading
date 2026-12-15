@@ -31,7 +31,7 @@
         "opt_call_share": 0.4463
       },
       "combined_score": 0.475,
-      "ret_945_close": null,
+      "ret_945_close": -1.347,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -65,7 +65,7 @@
         "opt_call_share": 0.6529
       },
       "combined_score": 0.601,
-      "ret_945_close": null,
+      "ret_945_close": -15.896,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -97,7 +97,7 @@
         "opt_call_share": 0.853
       },
       "combined_score": 0.2267,
-      "ret_945_close": null,
+      "ret_945_close": 2.61,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -126,7 +126,7 @@
         "opt_call_share": 0.1941
       },
       "combined_score": 0.4,
-      "ret_945_close": null,
+      "ret_945_close": -5.131,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -155,7 +155,7 @@
         "opt_call_share": 0.6622
       },
       "combined_score": 0.0667,
-      "ret_945_close": null,
+      "ret_945_close": 1.726,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -186,7 +186,7 @@
         "opt_call_share": null
       },
       "combined_score": null,
-      "ret_945_close": null,
+      "ret_945_close": -2.414,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -218,7 +218,7 @@
         "opt_call_share": 0.4017
       },
       "combined_score": 0.3855,
-      "ret_945_close": null,
+      "ret_945_close": 4.448,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -251,7 +251,7 @@
         "opt_call_share": 1.0
       },
       "combined_score": 0.3189,
-      "ret_945_close": null,
+      "ret_945_close": -1.495,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -280,7 +280,7 @@
         "opt_call_share": 0.7732
       },
       "combined_score": 0.2222,
-      "ret_945_close": null,
+      "ret_945_close": -1.485,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -311,7 +311,7 @@
         "opt_call_share": 0.9164
       },
       "combined_score": 0.4279,
-      "ret_945_close": null,
+      "ret_945_close": -2.401,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -344,7 +344,7 @@
         "opt_call_share": 0.9982
       },
       "combined_score": 0.4078,
-      "ret_945_close": null,
+      "ret_945_close": -1.345,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -377,7 +377,7 @@
         "opt_call_share": null
       },
       "combined_score": 0.4348,
-      "ret_945_close": null,
+      "ret_945_close": -2.41,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -406,7 +406,7 @@
         "opt_call_share": 0.9796
       },
       "combined_score": 0.3166,
-      "ret_945_close": null,
+      "ret_945_close": -2.463,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -435,7 +435,7 @@
         "opt_call_share": 0.0625
       },
       "combined_score": 0.2309,
-      "ret_945_close": null,
+      "ret_945_close": 0.757,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -464,7 +464,7 @@
         "opt_call_share": 0.9677
       },
       "combined_score": 0.0667,
-      "ret_945_close": null,
+      "ret_945_close": -2.011,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -495,7 +495,7 @@
         "opt_call_share": 0.7864
       },
       "combined_score": 0.4578,
-      "ret_945_close": null,
+      "ret_945_close": 0.643,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -527,7 +527,7 @@
         "opt_call_share": 0.2787
       },
       "combined_score": 0.4859,
-      "ret_945_close": null,
+      "ret_945_close": -2.511,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -556,7 +556,7 @@
         "opt_call_share": 0.9524
       },
       "combined_score": 0.4834,
-      "ret_945_close": null,
+      "ret_945_close": -2.221,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -588,7 +588,7 @@
         "opt_call_share": 0.9746
       },
       "combined_score": 0.7277,
-      "ret_945_close": null,
+      "ret_945_close": -1.921,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -621,7 +621,7 @@
         "opt_call_share": 0.7247
       },
       "combined_score": 0.6843,
-      "ret_945_close": null,
+      "ret_945_close": 5.063,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -650,7 +650,7 @@
         "opt_call_share": 0.9896
       },
       "combined_score": 0.2334,
-      "ret_945_close": null,
+      "ret_945_close": -3.638,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -679,7 +679,7 @@
         "opt_call_share": 0.6415
       },
       "combined_score": 0.7318,
-      "ret_945_close": null,
+      "ret_945_close": -0.551,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -708,7 +708,7 @@
         "opt_call_share": 0.6313
       },
       "combined_score": 0.3101,
-      "ret_945_close": null,
+      "ret_945_close": -1.867,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -740,7 +740,7 @@
         "opt_call_share": 0.6883
       },
       "combined_score": 0.2,
-      "ret_945_close": null,
+      "ret_945_close": 0.454,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -771,7 +771,7 @@
         "opt_call_share": 0.3394
       },
       "combined_score": 0.3224,
-      "ret_945_close": null,
+      "ret_945_close": -2.24,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -800,7 +800,7 @@
         "opt_call_share": 0.2202
       },
       "combined_score": 0.3121,
-      "ret_945_close": null,
+      "ret_945_close": 5.194,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -829,7 +829,7 @@
         "opt_call_share": 0.8588
       },
       "combined_score": 0.2498,
-      "ret_945_close": null,
+      "ret_945_close": -0.996,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -861,7 +861,7 @@
         "opt_call_share": 0.3047
       },
       "combined_score": 0.46,
-      "ret_945_close": null,
+      "ret_945_close": -3.495,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -892,7 +892,7 @@
         "opt_call_share": 0.0105
       },
       "combined_score": 0.2767,
-      "ret_945_close": null,
+      "ret_945_close": -2.751,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -921,7 +921,7 @@
         "opt_call_share": 0.1486
       },
       "combined_score": 0.3834,
-      "ret_945_close": null,
+      "ret_945_close": -2.238,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -954,7 +954,7 @@
         "opt_call_share": 0.4987
       },
       "combined_score": 0.5838,
-      "ret_945_close": null,
+      "ret_945_close": 1.101,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -988,7 +988,7 @@
         "opt_call_share": 0.9328
       },
       "combined_score": 0.5697,
-      "ret_945_close": null,
+      "ret_945_close": -1.589,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1023,7 +1023,7 @@
         "opt_call_share": 0.9991
       },
       "combined_score": 0.5943,
-      "ret_945_close": null,
+      "ret_945_close": 8.645,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1054,7 +1054,7 @@
         "opt_call_share": 0.3497
       },
       "combined_score": 0.4265,
-      "ret_945_close": null,
+      "ret_945_close": -1.466,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1086,7 +1086,7 @@
         "opt_call_share": 0.3502
       },
       "combined_score": 0.4759,
-      "ret_945_close": null,
+      "ret_945_close": 7.438,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1117,7 +1117,7 @@
         "opt_call_share": 0.6925
       },
       "combined_score": 0.5724,
-      "ret_945_close": null,
+      "ret_945_close": -2.627,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1148,7 +1148,7 @@
         "opt_call_share": 0.2036
       },
       "combined_score": 0.2522,
-      "ret_945_close": null,
+      "ret_945_close": -1.512,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1179,7 +1179,7 @@
         "opt_call_share": 0.8901
       },
       "combined_score": 0.4904,
-      "ret_945_close": null,
+      "ret_945_close": -0.91,
       "ret_1d": null,
       "ret_3d": null
     },
@@ -1208,9 +1208,10 @@
         "opt_call_share": 0.4632
       },
       "combined_score": 0.5737,
-      "ret_945_close": null,
+      "ret_945_close": 2.827,
       "ret_1d": null,
       "ret_3d": null
     }
-  ]
+  ],
+  "scored_at": "2026-12-15T16:10:05-05:00"
 }
