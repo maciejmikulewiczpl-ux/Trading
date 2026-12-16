@@ -19,7 +19,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "ai-supply-earnings",
-      "control": false
+      "control": false,
+      "ret_945_close": 5.993,
+      "gap_pct": 23.099
     },
     {
       "symbol": "MU",
@@ -37,7 +39,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "ai-chips",
-      "control": false
+      "control": false,
+      "ret_945_close": 3.254,
+      "gap_pct": 6.2
     },
     {
       "symbol": "STM",
@@ -55,7 +59,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "ai-chips",
-      "control": false
+      "control": false,
+      "ret_945_close": 1.88,
+      "gap_pct": 7.817
     },
     {
       "symbol": "WOR",
@@ -73,7 +79,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "industrials-earnings",
-      "control": false
+      "control": false,
+      "ret_945_close": 2.267,
+      "gap_pct": 12.01
     },
     {
       "symbol": "CAT",
@@ -91,7 +99,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "analyst-upgrade",
-      "control": false
+      "control": false,
+      "ret_945_close": -1.137,
+      "gap_pct": 3.393
     },
     {
       "symbol": "CIEN",
@@ -109,7 +119,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "ai-infra",
-      "control": false
+      "control": false,
+      "ret_945_close": 7.356,
+      "gap_pct": 6.119
     },
     {
       "symbol": "PRAX",
@@ -128,7 +140,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "fda-reject",
-      "control": false
+      "control": false,
+      "ret_945_close": -1.616,
+      "gap_pct": -15.254
     },
     {
       "symbol": "AG",
@@ -146,7 +160,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "m&a-acquirer",
-      "control": false
+      "control": false,
+      "ret_945_close": 2.279,
+      "gap_pct": -9.694
     },
     {
       "symbol": "KOD",
@@ -164,7 +180,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "dilution",
-      "control": false
+      "control": false,
+      "ret_945_close": 8.58,
+      "gap_pct": -1.887
     },
     {
       "symbol": "APP",
@@ -182,7 +200,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "adtech-momentum",
-      "control": false
+      "control": false,
+      "ret_945_close": -1.062,
+      "gap_pct": 4.456
     },
     {
       "symbol": "FRVO",
@@ -200,7 +220,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "energy-momentum",
-      "control": false
+      "control": false,
+      "ret_945_close": 3.459,
+      "gap_pct": 9.804
     },
     {
       "symbol": "AMD",
@@ -218,7 +240,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "ai-chips",
-      "control": false
+      "control": false,
+      "ret_945_close": 4.982,
+      "gap_pct": 7.103
     },
     {
       "symbol": "EXK",
@@ -236,7 +260,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "m&a-target",
-      "control": false
+      "control": false,
+      "ret_945_close": 2.69,
+      "gap_pct": 14.563
     },
     {
       "symbol": "BYND",
@@ -254,7 +280,9 @@
       "reddit_rank": 11,
       "earnings_day": false,
       "theme": "meme",
-      "control": false
+      "control": false,
+      "ret_945_close": -10.758,
+      "gap_pct": -3.481
     },
     {
       "symbol": "ANTD",
@@ -270,7 +298,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -6.9
+      "gap_pct": -6.9,
+      "ret_945_close": 0.725
     },
     {
       "symbol": "CLF",
@@ -286,7 +315,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 5.8
+      "gap_pct": 5.8,
+      "ret_945_close": -0.652
     },
     {
       "symbol": "AXSM",
@@ -302,7 +332,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -4.78
+      "gap_pct": -4.78,
+      "ret_945_close": -3.142
     },
     {
       "symbol": "ANTT",
@@ -318,7 +349,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 4.71
+      "gap_pct": 4.71,
+      "ret_945_close": -2.804
     },
     {
       "symbol": "ASST",
@@ -334,7 +366,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -4.13
+      "gap_pct": -4.13,
+      "ret_945_close": 2.513
     },
     {
       "symbol": "UNH",
@@ -350,7 +383,9 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -3.35
+      "gap_pct": -3.35,
+      "ret_945_close": 0.525
     }
-  ]
+  ],
+  "outcomes_at": "2026-12-16T16:05:09-05:00"
 }
