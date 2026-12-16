@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "logged_at": "2026-12-16T12:33:06-05:00",
+  "recs": [
+    {
+      "symbol": "JBL",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.6,
+      "reason": "Fiscal Q1 beat + large raise intact: adj EPS $4.96 vs $4.05; FY27 guide $22.25 EPS / $50.4B rev well above consensus ($17.46/$44.8B); Q2 guide also above. No new negative development; mild -0.78% unrealized is price action only. AI data-center supply-chain thesis unchanged.",
+      "sources": [
+        "websearch",
+        "edgar"
+      ],
+      "px_at_reeval": "269.8845",
+      "upl_pct_at_reeval": -0.78
+    },
+    {
+      "symbol": "MU",
+      "action": "trim",
+      "catalyst_changed": false,
+      "confidence": 0.4,
+      "reason": "Morning HBM 8-layer hybrid-bonding catalyst intact and today STRENGTHENED by a fresh named Apple $8.5B US memory-chip deal + HBM-price-doubling narrative (all positive). But MU is extended (+160% YTD) and reports fiscal Q1 earnings TOMORROW 12/17 = binary event with today good news already priced -> trim to manage event risk, not a catalyst reversal.",
+      "sources": [
+        "websearch"
+      ],
+      "px_at_reeval": "780.15",
+      "upl_pct_at_reeval": -0.69
+    },
+    {
+      "symbol": "ORCL",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.55,
+      "reason": "Carried from 12-15 (Q2 beat, cloud infra +146%). Core thesis intact: TD Cowen reiterates Buy $180 PT (largest OCI beat ever), $638B backlog, stock +3.4% on the day. $13.3B customer prepayment refund tied to new US AI-chip-export curbs is a named negative but market shrugged it off (stock up, Buy reaffirmed) -> watch item, not an exit trigger.",
+      "sources": [
+        "websearch"
+      ],
+      "px_at_reeval": "107.65",
+      "upl_pct_at_reeval": -0.24
+    },
+    {
+      "symbol": "STM",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.6,
+      "reason": "Morning AWS-partnership catalyst CONFIRMED and expanded today: second multi-year multibillion-dollar AWS optical-interconnect laser supply deal + ST Lumiere platform launch. Thesis strengthened, no negative; -0.9% unrealized is price action only.",
+      "sources": [
+        "websearch",
+        "edgar"
+      ],
+      "px_at_reeval": "42.945",
+      "upl_pct_at_reeval": -0.9
+    }
+  ]
+}
