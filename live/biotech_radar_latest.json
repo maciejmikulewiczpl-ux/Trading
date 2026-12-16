@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated": "2026-12-15T08:16:51-05:00",
+  "date": "2026-12-16",
+  "generated": "2026-12-16T08:16:57-05:00",
   "probs_asof": "2026-06-30",
   "surge_pct": 0.3,
   "fwd_days": 10,
@@ -26,7 +26,7 @@
       "extended": false,
       "pos_in_range": 0.878,
       "tightness": 0.215,
-      "market_cap": 10697445362.961182,
+      "market_cap": 10585478652.09,
       "in_band": false,
       "dollar_vol": 165808069.0,
       "liquid": true,
@@ -35,7 +35,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +4% 5d, 16% short",
-      "days_to_catalyst": 103,
+      "days_to_catalyst": 102,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -63,7 +63,7 @@
       "conviction": "HIGH",
       "stop": 345.38,
       "trail_pct": 28,
-      "structure": "Phase 3 ~103d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
+      "structure": "Phase 3 ~102d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     },
     {
       "cash_runway_months": null,
@@ -77,7 +77,7 @@
       "extended": false,
       "pos_in_range": 0.986,
       "tightness": 0.087,
-      "market_cap": 25165159275.70578,
+      "market_cap": 23950317810.0,
       "in_band": false,
       "dollar_vol": 187631149.0,
       "liquid": true,
@@ -86,7 +86,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +3% 5d, 7% short",
-      "days_to_catalyst": 22,
+      "days_to_catalyst": 21,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2026-12-30",
       "cat_quality": "phase2",
@@ -96,11 +96,6 @@
           "date": "2027-01-06",
           "phase": "PHASE1,PHASE2",
           "title": "A Ph1b/2 Study of Axatilimab Monotherapy in Ch"
-        },
-        {
-          "date": "2027-09-28",
-          "phase": "PHASE3",
-          "title": "A Study to Evaluate Axatilimab and Corticoster"
         }
       ],
       "insider_buys": 0,
@@ -109,7 +104,7 @@
       "conviction": "MED",
       "stop": 92.59,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~22d = the sweet spot) - buy the run-up, TARGET EXIT ~2026-12-30 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~21d = the sweet spot) - buy the run-up, TARGET EXIT ~2026-12-30 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 13.9,
@@ -123,7 +118,7 @@
       "extended": false,
       "pos_in_range": 1.0,
       "tightness": 0.269,
-      "market_cap": 3754004599.549198,
+      "market_cap": 3834149860.32,
       "in_band": false,
       "dollar_vol": 37335240.0,
       "liquid": true,
@@ -132,7 +127,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +3% 5d, 9% short",
-      "days_to_catalyst": 103,
+      "days_to_catalyst": 102,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-03-21",
       "cat_quality": "phase2",
@@ -160,7 +155,7 @@
       "conviction": "MED",
       "stop": 17.57,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~103d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~102d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -174,7 +169,7 @@
       "extended": false,
       "pos_in_range": 0.873,
       "tightness": 0.203,
-      "market_cap": 10483137344.109375,
+      "market_cap": 10740948261.119999,
       "in_band": false,
       "dollar_vol": 80809966.0,
       "liquid": true,
@@ -183,7 +178,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, 16% short",
-      "days_to_catalyst": 75,
+      "days_to_catalyst": 74,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-02-21",
       "cat_quality": "phase2",
@@ -206,7 +201,7 @@
       "conviction": "MED",
       "stop": 265.32,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~75d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~74d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -220,7 +215,7 @@
       "extended": false,
       "pos_in_range": 1.0,
       "tightness": 0.209,
-      "market_cap": 5558905681.40276,
+      "market_cap": 5657777615.7,
       "in_band": false,
       "dollar_vol": 69846249.0,
       "liquid": true,
@@ -229,7 +224,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +3% 5d, 14% short",
-      "days_to_catalyst": 87,
+      "days_to_catalyst": 86,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-03-05",
       "cat_quality": "phase2",
@@ -257,7 +252,7 @@
       "conviction": "MED",
       "stop": 43.43,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~87d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-05 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~86d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-05 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 12.1,
@@ -271,9 +266,9 @@
       "extended": false,
       "pos_in_range": 0.738,
       "tightness": 0.579,
-      "market_cap": 314452760.86594105,
+      "market_cap": 318685790.48999995,
       "in_band": true,
-      "dollar_vol": 15535025.0,
+      "dollar_vol": 15539991.0,
       "liquid": true,
       "short_pct": 0.14729999,
       "bucket_label": "vol>=2x & +10%/5d",
@@ -285,69 +280,12 @@
       "exit_by": null,
       "cat_quality": null,
       "platform": false,
-      "catalysts": [
-        {
-          "date": "2027-09-30",
-          "phase": "PHASE3",
-          "title": "Motion Delos: An Open Label Safety and Efficac"
-        },
-        {
-          "date": "2027-11",
-          "phase": "PHASE3",
-          "title": "Randomized Withdrawal Study in Patients With S"
-        },
-        {
-          "date": "2028-03",
-          "phase": "PHASE3",
-          "title": "Evaluation of Efficacy and Safety of Milsaperi"
-        }
-      ],
+      "catalysts": [],
       "insider_buys": 3,
       "insider_usd": 38094.0,
       "insider_recent": "2026-11-05",
       "conviction": "MED",
       "stop": 3.9,
-      "trail_pct": 28,
-      "structure": "no near-term Phase-2 catalyst - momentum/heat play only (higher uncertainty)."
-    },
-    {
-      "cash_runway_months": 107.2,
-      "dilution_risk": false,
-      "symbol": "DMRA",
-      "name": "Damora Therapeutics, Inc.",
-      "price": 31.98,
-      "heat": 0.71,
-      "setup": 0.26,
-      "near_high": 0.917,
-      "extended": false,
-      "pos_in_range": 1.0,
-      "tightness": 0.534,
-      "market_cap": 1979713620.822258,
-      "in_band": true,
-      "dollar_vol": 17788734.0,
-      "liquid": true,
-      "short_pct": 0.0766,
-      "bucket_label": "+10%/5d",
-      "p_up": 0.0911,
-      "p_down": 0.0318,
-      "why": "+18% 5d, 8% short",
-      "days_to_catalyst": null,
-      "nearest_phase": null,
-      "exit_by": null,
-      "cat_quality": null,
-      "platform": false,
-      "catalysts": [
-        {
-          "date": "2030-06",
-          "phase": "PHASE1",
-          "title": "A Study to Evaluate DMR-001 in Participants Wi"
-        }
-      ],
-      "insider_buys": 1,
-      "insider_usd": 252875.0,
-      "insider_recent": "2026-09-28",
-      "conviction": "MED",
-      "stop": 23.98,
       "trail_pct": 28,
       "structure": "no near-term Phase-2 catalyst - momentum/heat play only (higher uncertainty)."
     },
@@ -363,7 +301,7 @@
       "extended": false,
       "pos_in_range": 0.842,
       "tightness": 0.229,
-      "market_cap": 3481649758.2435093,
+      "market_cap": 3485397511.8,
       "in_band": false,
       "dollar_vol": 43197927.0,
       "liquid": true,
@@ -401,6 +339,57 @@
       "stop": 13.93,
       "trail_pct": 28,
       "structure": "no near-term Phase-2 catalyst - momentum/heat play only (higher uncertainty)."
+    },
+    {
+      "cash_runway_months": 40.5,
+      "dilution_risk": false,
+      "symbol": "KYMR",
+      "name": "Kymera Therapeutics, Inc.",
+      "price": 153.09,
+      "heat": 0.75,
+      "setup": 0.58,
+      "near_high": 0.84,
+      "extended": false,
+      "pos_in_range": 0.637,
+      "tightness": 0.506,
+      "market_cap": 15066077598.32,
+      "in_band": false,
+      "dollar_vol": 422087338.0,
+      "liquid": true,
+      "short_pct": 0.0917,
+      "bucket_label": "baseline",
+      "p_up": 0.0564,
+      "p_down": 0.02,
+      "why": "9% short",
+      "days_to_catalyst": 43,
+      "nearest_phase": "PHASE1",
+      "exit_by": null,
+      "cat_quality": "phase1_weak",
+      "platform": false,
+      "catalysts": [
+        {
+          "date": "2027-01",
+          "phase": "PHASE1",
+          "title": "A Clinical Trial to Look at How KT-621 is Abso"
+        },
+        {
+          "date": "2027-04",
+          "phase": "PHASE1",
+          "title": "A Study to Evaluate Different Oral Formulation"
+        },
+        {
+          "date": "2027-06",
+          "phase": "PHASE2",
+          "title": "A Study of KT-621 Administered Orally to Parti"
+        }
+      ],
+      "insider_buys": 4,
+      "insider_usd": 624999973.0,
+      "insider_recent": "2026-11-30",
+      "conviction": "MED",
+      "stop": 114.82,
+      "trail_pct": 28,
+      "structure": "Phase 1 only ~43d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     }
   ],
   "heat": [
@@ -416,9 +405,9 @@
       "extended": false,
       "pos_in_range": 0.957,
       "tightness": 0.554,
-      "market_cap": 5061355506.284924,
+      "market_cap": 5117465444.570001,
       "in_band": false,
-      "dollar_vol": 165145805.0,
+      "dollar_vol": 165172000.0,
       "liquid": true,
       "short_pct": 0.19489999,
       "bucket_label": "vol>=1.5x & +5%/5d",
@@ -467,9 +456,9 @@
       "extended": false,
       "pos_in_range": 0.738,
       "tightness": 0.579,
-      "market_cap": 314452760.86594105,
+      "market_cap": 318685790.48999995,
       "in_band": true,
-      "dollar_vol": 15535025.0,
+      "dollar_vol": 15539991.0,
       "liquid": true,
       "short_pct": 0.14729999,
       "bucket_label": "vol>=2x & +10%/5d",
@@ -481,23 +470,7 @@
       "exit_by": null,
       "cat_quality": null,
       "platform": false,
-      "catalysts": [
-        {
-          "date": "2027-09-30",
-          "phase": "PHASE3",
-          "title": "Motion Delos: An Open Label Safety and Efficac"
-        },
-        {
-          "date": "2027-11",
-          "phase": "PHASE3",
-          "title": "Randomized Withdrawal Study in Patients With S"
-        },
-        {
-          "date": "2028-03",
-          "phase": "PHASE3",
-          "title": "Evaluation of Efficacy and Safety of Milsaperi"
-        }
-      ],
+      "catalysts": [],
       "insider_buys": 3,
       "insider_usd": 38094.0,
       "insider_recent": "2026-11-05",
@@ -518,7 +491,7 @@
       "extended": false,
       "pos_in_range": 0.916,
       "tightness": 0.305,
-      "market_cap": 5959958499.0,
+      "market_cap": 6021355562.04,
       "in_band": false,
       "dollar_vol": 131833899.0,
       "liquid": true,
@@ -564,7 +537,7 @@
       "extended": false,
       "pos_in_range": 0.995,
       "tightness": 0.358,
-      "market_cap": 7417731590.109673,
+      "market_cap": 7294601122.76,
       "in_band": false,
       "dollar_vol": 143592683.0,
       "liquid": true,
@@ -615,7 +588,7 @@
       "extended": false,
       "pos_in_range": 0.853,
       "tightness": 0.414,
-      "market_cap": 2174375133.195801,
+      "market_cap": 2189562637.8399997,
       "in_band": false,
       "dollar_vol": 17907799.0,
       "liquid": true,
@@ -650,7 +623,7 @@
       "extended": false,
       "pos_in_range": 0.819,
       "tightness": 0.244,
-      "market_cap": 4326386405.74213,
+      "market_cap": 5040085510.7,
       "in_band": false,
       "dollar_vol": 57451105.0,
       "liquid": true,
@@ -659,7 +632,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "vol building 1.4x, coiled near range-top, +2% 5d, 25% short",
-      "days_to_catalyst": 136,
+      "days_to_catalyst": 135,
       "nearest_phase": "PHASE1",
       "exit_by": null,
       "cat_quality": "phase1_weak",
@@ -687,7 +660,7 @@
       "conviction": "LOW",
       "stop": 14.68,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~136d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "Phase 1 only ~135d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     },
     {
       "cash_runway_months": 40.5,
@@ -701,7 +674,7 @@
       "extended": false,
       "pos_in_range": 0.637,
       "tightness": 0.506,
-      "market_cap": 15118417438.078033,
+      "market_cap": 15066077598.32,
       "in_band": false,
       "dollar_vol": 422087338.0,
       "liquid": true,
@@ -710,7 +683,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "9% short",
-      "days_to_catalyst": 44,
+      "days_to_catalyst": 43,
       "nearest_phase": "PHASE1",
       "exit_by": null,
       "cat_quality": "phase1_weak",
@@ -738,7 +711,7 @@
       "conviction": "MED",
       "stop": 114.82,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~44d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "Phase 1 only ~43d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     },
     {
       "cash_runway_months": 47.1,
@@ -752,7 +725,7 @@
       "extended": true,
       "pos_in_range": 1.0,
       "tightness": 0.379,
-      "market_cap": 8857023241.5,
+      "market_cap": 8864133754.34,
       "in_band": false,
       "dollar_vol": 150196255.0,
       "liquid": true,
@@ -761,7 +734,7 @@
       "p_up": 0.031,
       "p_down": 0.0097,
       "why": "coiled near range-top, +7% 5d, 19% short",
-      "days_to_catalyst": 143,
+      "days_to_catalyst": 142,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-04-30",
       "cat_quality": "phase2",
@@ -789,7 +762,7 @@
       "conviction": "MED",
       "stop": 95.81,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~143d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-04-30 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~142d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-04-30 (~1wk BEFORE data); don't hold the binary."
     }
   ]
 }
