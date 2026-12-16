@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-16",
+  "logged_at": "2026-12-16T09:38:39-05:00",
+  "picks": [
+    {
+      "symbol": "JBL",
+      "signal": 1,
+      "confidence": 0.6,
+      "reason": "Fiscal Q1 beat: adj EPS $4.96 vs $4.05 est, rev $12.5B vs $11.0B; raised FY2027 outlook to $50.4B rev / $22.25 core EPS (well above consensus). +12-17% pm. AI data-center supply chain tailwind. Clean beat+raise mega-move.",
+      "sources": [
+        "websearch",
+        "stocktwits",
+        "edgar"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "ai-supply-earnings",
+      "control": false
+    },
+    {
+      "symbol": "MU",
+      "signal": 1,
+      "confidence": 0.5,
+      "reason": "Up ~5-6.6% after reportedly developing an 8-layer hybrid-bonding-based HBM sample; AI memory demand narrative. Fresh product catalyst (not earnings). Chip complex broadly bid today.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.17,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "ai-chips",
+      "control": false
+    },
+    {
+      "symbol": "STM",
+      "signal": 1,
+      "confidence": 0.5,
+      "reason": "STMicroelectronics +8.6% pm on an expanded partnership with AWS; benefits from AI data-center / chip-export easing theme. Named dated deal catalyst.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "ai-chips",
+      "control": false
+    },
+    {
+      "symbol": "WOR",
+      "signal": 1,
+      "confidence": 0.5,
+      "reason": "Worthington fiscal Q2 adj EPS 90c vs 71c est; +16% pm. Clean earnings beat, industrials/steel. Earnings-day gappy.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "industrials-earnings",
+      "control": false
+    },
+    {
+      "symbol": "CAT",
+      "signal": 1,
+      "confidence": 0.45,
+      "reason": "Caterpillar +2.6% after Barclays upgrade to Overweight from Equalweight. Small-gap fresh analyst catalyst (pre-registered favored bucket).",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 1.88,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "analyst-upgrade",
+      "control": false
+    },
+    {
+      "symbol": "CIEN",
+      "signal": 1,
+      "confidence": 0.45,
+      "reason": "Ciena +3.3% after Susquehanna initiated Positive, $350 PT, flagged as beneficiary of data-center interconnect / AI infrastructure demand. Fresh small-gap analyst catalyst.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.09,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "ai-infra",
+      "control": false
+    },
+    {
+      "symbol": "PRAX",
+      "signal": -1,
+      "confidence": 0.5,
+      "reason": "Praxis Precision -12-13% after FDA REJECTED its application for a therapy for rare/severe epilepsies. Clear bearish binary. (StockTwits still 100% bull = contrarian crowd, not direction.)",
+      "sources": [
+        "websearch",
+        "stocktwits",
+        "edgar"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "fda-reject",
+      "control": false
+    },
+    {
+      "symbol": "AG",
+      "signal": -1,
+      "confidence": 0.4,
+      "reason": "First Majestic Silver (AG) = ACQUIRER, -11.78%, agreed to buy Endeavour Silver for $2.6B; acquirer selling off on dilutive/expensive deal (plus silver softness). Bearish same-day reaction.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 9.77,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "m&a-acquirer",
+      "control": false
+    },
+    {
+      "symbol": "KOD",
+      "signal": -1,
+      "confidence": 0.4,
+      "reason": "Kodiak Sciences filed a 424B5 (securities offering) overnight -- dilutive capital raise the day after its Phase 3 PEAK win. Classic sell-the-raise setup.",
+      "sources": [
+        "edgar",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "dilution",
+      "control": false
+    },
+    {
+      "symbol": "APP",
+      "signal": 0,
+      "confidence": 0.3,
+      "reason": "AppLovin +6% pm with an 8-K filed this morning but no named catalyst confirmed; moving with AI/adtech complex. Momentum, catalyst unconfirmed -> neutral.",
+      "sources": [
+        "edgar",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": 3.88,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "adtech-momentum",
+      "control": false
+    },
+    {
+      "symbol": "FRVO",
+      "signal": 0,
+      "confidence": 0.25,
+      "reason": "Fervo Energy +15% pm, 8-K filed 09:02, StockTwits trending; catalyst not confirmed via news. Big-gapper fade risk; crowding not a confirmed catalyst -> neutral.",
+      "sources": [
+        "edgar",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "energy-momentum",
+      "control": false
+    },
+    {
+      "symbol": "AMD",
+      "signal": 0,
+      "confidence": 0.3,
+      "reason": "AMD +6-7% pm on Trump-Xi chip-export easing + AI-semis rebound; sympathy move, no AMD-specific fresh catalyst and 3rd chip name (MU/STM already cover it) -> neutral to avoid piling.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.87,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "ai-chips",
+      "control": false
+    },
+    {
+      "symbol": "EXK",
+      "signal": 0,
+      "confidence": 0.3,
+      "reason": "Endeavour Silver +14% as M&A TARGET (First Majestic buying it). Clear bullish event but stock pins toward deal terms (stock deal -> tracks AG which is down); no intraday continuation expected -> neutral.",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "m&a-target",
+      "control": false
+    },
+    {
+      "symbol": "BYND",
+      "signal": 0,
+      "confidence": 0.2,
+      "reason": "Beyond Meat reddit/WSB mention surge (#11, 52 vs 3 mentions) with no fresh dated catalyst; meme crowding only.",
+      "sources": [
+        "reddit",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": null,
+      "reddit_rank": 11,
+      "earnings_day": false,
+      "theme": "meme",
+      "control": false
+    },
+    {
+      "symbol": "ANTD",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -6.9
+    },
+    {
+      "symbol": "CLF",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 5.8
+    },
+    {
+      "symbol": "AXSM",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -4.78
+    },
+    {
+      "symbol": "ANTT",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 4.71
+    },
+    {
+      "symbol": "ASST",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -4.13
+    },
+    {
+      "symbol": "UNH",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -3.35
+    }
+  ]
+}
