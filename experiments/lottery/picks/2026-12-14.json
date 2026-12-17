@@ -33,7 +33,7 @@
       "combined_score": null,
       "ret_945_close": -1.728,
       "ret_1d": -1.478,
-      "ret_3d": null
+      "ret_3d": -1.173
     },
     {
       "symbol": "ABSI",
@@ -66,7 +66,7 @@
       "combined_score": 0.0926,
       "ret_945_close": -5.507,
       "ret_1d": -33.366,
-      "ret_3d": null
+      "ret_3d": -13.716
     },
     {
       "symbol": "ALAB",
@@ -95,7 +95,7 @@
       "combined_score": 0.464,
       "ret_945_close": -5.747,
       "ret_1d": 1.805,
-      "ret_3d": null
+      "ret_3d": 28.903
     },
     {
       "symbol": "AM",
@@ -126,7 +126,7 @@
       "combined_score": 0.2667,
       "ret_945_close": 0.025,
       "ret_1d": -2.001,
-      "ret_3d": null
+      "ret_3d": 0.371
     },
     {
       "symbol": "AMD",
@@ -157,7 +157,7 @@
       "combined_score": 0.5624,
       "ret_945_close": -4.596,
       "ret_1d": 1.756,
-      "ret_3d": null
+      "ret_3d": 24.116
     },
     {
       "symbol": "ARES",
@@ -186,7 +186,7 @@
       "combined_score": 0.4243,
       "ret_945_close": -4.52,
       "ret_1d": -1.451,
-      "ret_3d": null
+      "ret_3d": 0.762
     },
     {
       "symbol": "AZN",
@@ -215,7 +215,7 @@
       "combined_score": 0.0449,
       "ret_945_close": -0.215,
       "ret_1d": -1.754,
-      "ret_3d": null
+      "ret_3d": -2.623
     },
     {
       "symbol": "BA",
@@ -247,7 +247,7 @@
       "combined_score": 0.3931,
       "ret_945_close": -0.276,
       "ret_1d": -0.681,
-      "ret_3d": null
+      "ret_3d": 0.694
     },
     {
       "symbol": "BMY",
@@ -278,7 +278,7 @@
       "combined_score": 0.479,
       "ret_945_close": -0.5,
       "ret_1d": -2.443,
-      "ret_3d": null
+      "ret_3d": -1.641
     },
     {
       "symbol": "CELH",
@@ -309,7 +309,7 @@
       "combined_score": 0.1358,
       "ret_945_close": -3.083,
       "ret_1d": 0.463,
-      "ret_3d": null
+      "ret_3d": 0.145
     },
     {
       "symbol": "CHTR",
@@ -338,7 +338,7 @@
       "combined_score": 0.4849,
       "ret_945_close": 0.183,
       "ret_1d": -0.716,
-      "ret_3d": null
+      "ret_3d": -0.859
     },
     {
       "symbol": "COO",
@@ -369,7 +369,7 @@
       "combined_score": null,
       "ret_945_close": -1.026,
       "ret_1d": -2.65,
-      "ret_3d": null
+      "ret_3d": -3.169
     },
     {
       "symbol": "CRMD",
@@ -402,7 +402,7 @@
       "combined_score": 0.4893,
       "ret_945_close": -0.615,
       "ret_1d": 3.445,
-      "ret_3d": null
+      "ret_3d": -0.795
     },
     {
       "symbol": "CRVS",
@@ -435,7 +435,7 @@
       "combined_score": 0.5313,
       "ret_945_close": -2.786,
       "ret_1d": -2.559,
-      "ret_3d": null
+      "ret_3d": -1.617
     },
     {
       "symbol": "DDOG",
@@ -464,7 +464,7 @@
       "combined_score": 0.1919,
       "ret_945_close": -2.183,
       "ret_1d": 6.203,
-      "ret_3d": null
+      "ret_3d": 14.217
     },
     {
       "symbol": "DTE",
@@ -495,7 +495,7 @@
       "combined_score": 0.2933,
       "ret_945_close": 0.896,
       "ret_1d": -0.901,
-      "ret_3d": null
+      "ret_3d": 0.078
     },
     {
       "symbol": "ET",
@@ -526,7 +526,7 @@
       "combined_score": 0.383,
       "ret_945_close": -0.768,
       "ret_1d": -2.463,
-      "ret_3d": null
+      "ret_3d": -0.187
     },
     {
       "symbol": "EW",
@@ -555,7 +555,7 @@
       "combined_score": 0.5292,
       "ret_945_close": -0.978,
       "ret_1d": -0.867,
-      "ret_3d": null
+      "ret_3d": 0.772
     },
     {
       "symbol": "FLEX",
@@ -584,7 +584,7 @@
       "combined_score": 0.6202,
       "ret_945_close": -2.831,
       "ret_1d": 4.246,
-      "ret_3d": null
+      "ret_3d": 21.875
     },
     {
       "symbol": "GE",
@@ -615,7 +615,7 @@
       "combined_score": 0.611,
       "ret_945_close": -0.977,
       "ret_1d": -2.756,
-      "ret_3d": null
+      "ret_3d": -1.914
     },
     {
       "symbol": "HAS",
@@ -646,7 +646,7 @@
       "combined_score": null,
       "ret_945_close": -0.326,
       "ret_1d": -1.359,
-      "ret_3d": null
+      "ret_3d": -2.234
     },
     {
       "symbol": "HIMS",
@@ -678,7 +678,7 @@
       "combined_score": 0.3522,
       "ret_945_close": -2.359,
       "ret_1d": 0.083,
-      "ret_3d": null
+      "ret_3d": 8.056
     },
     {
       "symbol": "LEGN",
@@ -711,7 +711,7 @@
       "combined_score": 0.6772,
       "ret_945_close": -1.72,
       "ret_1d": -1.996,
-      "ret_3d": null
+      "ret_3d": 12.726
     },
     {
       "symbol": "META",
@@ -742,7 +742,7 @@
       "combined_score": 0.6489,
       "ret_945_close": -4.131,
       "ret_1d": -0.165,
-      "ret_3d": null
+      "ret_3d": 6.728
     },
     {
       "symbol": "MU",
@@ -773,7 +773,7 @@
       "combined_score": 0.5788,
       "ret_945_close": -5.561,
       "ret_1d": 0.504,
-      "ret_3d": null
+      "ret_3d": 16.525
     },
     {
       "symbol": "NFLX",
@@ -805,7 +805,7 @@
       "combined_score": 0.4754,
       "ret_945_close": -2.353,
       "ret_1d": -1.398,
-      "ret_3d": null
+      "ret_3d": 1.869
     },
     {
       "symbol": "NOW",
@@ -834,7 +834,7 @@
       "combined_score": 0.2592,
       "ret_945_close": 0.0,
       "ret_1d": -0.936,
-      "ret_3d": null
+      "ret_3d": 1.449
     },
     {
       "symbol": "NVDA",
@@ -866,7 +866,7 @@
       "combined_score": 0.411,
       "ret_945_close": -3.359,
       "ret_1d": -3.497,
-      "ret_3d": null
+      "ret_3d": 11.531
     },
     {
       "symbol": "ORCL",
@@ -898,7 +898,7 @@
       "combined_score": 0.2716,
       "ret_945_close": -4.661,
       "ret_1d": 9.963,
-      "ret_3d": null
+      "ret_3d": 21.834
     },
     {
       "symbol": "PFG",
@@ -929,7 +929,7 @@
       "combined_score": 0.6043,
       "ret_945_close": 1.892,
       "ret_1d": -1.024,
-      "ret_3d": null
+      "ret_3d": 0.494
     },
     {
       "symbol": "PNC",
@@ -958,7 +958,7 @@
       "combined_score": 0.3182,
       "ret_945_close": -2.316,
       "ret_1d": -1.615,
-      "ret_3d": null
+      "ret_3d": 1.279
     },
     {
       "symbol": "QQQ",
@@ -989,7 +989,7 @@
       "combined_score": 0.24,
       "ret_945_close": -2.322,
       "ret_1d": -0.853,
-      "ret_3d": null
+      "ret_3d": 5.662
     },
     {
       "symbol": "RKLB",
@@ -1021,7 +1021,7 @@
       "combined_score": 0.4446,
       "ret_945_close": 0.351,
       "ret_1d": 0.246,
-      "ret_3d": null
+      "ret_3d": -0.246
     },
     {
       "symbol": "SLS",
@@ -1054,7 +1054,7 @@
       "combined_score": 0.4835,
       "ret_945_close": -6.802,
       "ret_1d": -19.725,
-      "ret_3d": null
+      "ret_3d": -19.125
     },
     {
       "symbol": "SOXL",
@@ -1087,7 +1087,7 @@
       "combined_score": 0.7724,
       "ret_945_close": -12.26,
       "ret_1d": -1.664,
-      "ret_3d": null
+      "ret_3d": 48.548
     },
     {
       "symbol": "SPCX",
@@ -1119,7 +1119,7 @@
       "combined_score": 0.3931,
       "ret_945_close": -0.652,
       "ret_1d": 1.559,
-      "ret_3d": null
+      "ret_3d": 3.73
     },
     {
       "symbol": "SPY",
@@ -1150,7 +1150,7 @@
       "combined_score": 0.3,
       "ret_945_close": -1.619,
       "ret_1d": -1.273,
-      "ret_3d": null
+      "ret_3d": 3.107
     },
     {
       "symbol": "SRPT",
@@ -1181,7 +1181,7 @@
       "combined_score": 0.4074,
       "ret_945_close": -8.357,
       "ret_1d": 2.542,
-      "ret_3d": null
+      "ret_3d": 8.166
     },
     {
       "symbol": "USAR",
@@ -1215,7 +1215,7 @@
       "combined_score": 0.6803,
       "ret_945_close": -2.783,
       "ret_1d": -13.241,
-      "ret_3d": null
+      "ret_3d": -8.333
     },
     {
       "symbol": "VOO",
@@ -1246,7 +1246,7 @@
       "combined_score": 0.27,
       "ret_945_close": -1.751,
       "ret_1d": -1.328,
-      "ret_3d": null
+      "ret_3d": 3.029
     },
     {
       "symbol": "VST",
@@ -1275,7 +1275,7 @@
       "combined_score": 0.1515,
       "ret_945_close": -0.692,
       "ret_1d": 1.303,
-      "ret_3d": null
+      "ret_3d": 6.051
     },
     {
       "symbol": "WFC",
@@ -1304,7 +1304,7 @@
       "combined_score": 0.0,
       "ret_945_close": -1.868,
       "ret_1d": -0.96,
-      "ret_3d": null
+      "ret_3d": 4.07
     },
     {
       "symbol": "WULF",
@@ -1337,7 +1337,7 @@
       "combined_score": 0.5562,
       "ret_945_close": -7.874,
       "ret_1d": 5.578,
-      "ret_3d": null
+      "ret_3d": 18.689
     },
     {
       "symbol": "XLF",
@@ -1368,9 +1368,9 @@
       "combined_score": 0.0864,
       "ret_945_close": -1.368,
       "ret_1d": -1.584,
-      "ret_3d": null
+      "ret_3d": 1.062
     }
   ],
   "scored_at": "2026-12-14T16:10:07-05:00",
-  "backfilled_at": "2026-12-16T16:10:06-05:00"
+  "backfilled_at": "2026-12-17T16:10:06-05:00"
 }
