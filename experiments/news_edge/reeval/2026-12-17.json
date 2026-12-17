@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "logged_at": "2026-12-17T12:32:45-05:00",
+  "recs": [
+    {
+      "symbol": "ACN",
+      "action": "trim",
+      "catalyst_changed": false,
+      "confidence": 0.45,
+      "reason": "FQ1 EPS beat ($4.06 vs $3.95) and strong bookings intact, but Q2 revenue guide $17.85-18.50B is BELOW Street $18.66B and the reaction is muted/bearish despite the beat (partial bad news in the same release). Trim to reduce exposure while forward guide is soft; no NEW post-morning development.",
+      "sources": [
+        "webSearch:yahoo-finance",
+        "webSearch:benzinga",
+        "webSearch:invezz",
+        "edgar-8k"
+      ],
+      "px_at_reeval": 214.62,
+      "upl_pct_at_reeval": -0.05
+    },
+    {
+      "symbol": "JBL",
+      "action": "trim",
+      "catalyst_changed": false,
+      "confidence": 0.5,
+      "reason": "Prior-day Q1 beat + raised FY27 outlook ($50.4B rev, $22.25 adj EPS) thesis intact, but name is extended (+12% unrealized, +15-18% since the print) and Robert W. Baird DOWNGRADED to Neutral (PT $300, near spot) + Argus cut PT $475->$375 today. Extended/crowded + valuation downgrade = trim; thesis not broken.",
+      "sources": [
+        "webSearch:gurufocus",
+        "webSearch:benzinga",
+        "webSearch:marketbeat"
+      ],
+      "px_at_reeval": 305.55,
+      "upl_pct_at_reeval": 12.34
+    },
+    {
+      "symbol": "KMX",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.7,
+      "reason": "Today's +1 pick: FQ3 blowout confirmed intraday (adj EPS $0.76 vs $0.44 est, rev +15% to $6.68B, retail units +14.4%), buyback restart, CEO flagged resilient consumer, improved FY unit-margin guide. +13% intraday, catalyst fully intact and confirmed post-open. No fresh negative.",
+      "sources": [
+        "webSearch:gurufocus",
+        "webSearch:benzinga",
+        "webSearch:investing",
+        "edgar-8k"
+      ],
+      "px_at_reeval": 56.9122,
+      "upl_pct_at_reeval": 10.02
+    },
+    {
+      "symbol": "MU",
+      "action": "trim",
+      "catalyst_changed": false,
+      "confidence": 0.5,
+      "reason": "Reports FQ1 earnings AFTER CLOSE tonight = binary event, options pricing ~+/-10.5% implied move; up +3.5% today on chip rally + 2028 Apple memory deal. Catalyst intact but major same-day event risk into the print; trim to lock part of the +6.9% gain and cut binary exposure. Earnings not yet out so catalyst_changed:false.",
+      "sources": [
+        "webSearch:tipranks",
+        "webSearch:tradingkey",
+        "webSearch:earnings-watcher"
+      ],
+      "px_at_reeval": 839.8,
+      "upl_pct_at_reeval": 6.91
+    },
+    {
+      "symbol": "ORCL",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.65,
+      "reason": "12-15 pick (fiscal Q2 beat, cloud infra +146%). Catalyst REINFORCED today: +3.8% more (after ~+10% prior day) on $110B AI-datacenter cost-deferral detail + fully-funded-through-FY2030; Phillip Securities initiated Strong Buy, Cantor Buy $207, Goldman Buy $184. Extended but no bad news; don't exit on extension alone.",
+      "sources": [
+        "webSearch:yahoo-finance",
+        "webSearch:fool",
+        "webSearch:blockchain-news"
+      ],
+      "px_at_reeval": 119.4692,
+      "upl_pct_at_reeval": 10.71
+    },
+    {
+      "symbol": "STM",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.6,
+      "reason": "Prior-day hold on the multibillion-dollar AWS laser/data-center partnership (announced 12-16). Catalyst intact and extending: +4.2% today, ~+14% two-day; analysts Moderate Buy, avg PT $70. No offering/negative development on the name today. Hold.",
+      "sources": [
+        "webSearch:gurufocus",
+        "webSearch:marketbeat",
+        "webSearch:tickeron"
+      ],
+      "px_at_reeval": 46.27,
+      "upl_pct_at_reeval": 6.78
+    }
+  ]
+}
