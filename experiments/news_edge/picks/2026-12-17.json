@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-17",
+  "logged_at": "2026-12-17T09:37:06-05:00",
+  "picks": [
+    {
+      "symbol": "KMX",
+      "signal": 1,
+      "confidence": 0.6,
+      "reason": "FQ3 blowout: revenue +15.3% to $6.7B, adj EPS $0.76 vs $0.52 YoY (est ~$0.42); +8.6% premarket",
+      "sources": [
+        "investing",
+        "edgar-8k"
+      ],
+      "source_signals": {
+        "stocktwits": -1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "earnings-retail",
+      "control": false
+    },
+    {
+      "symbol": "ACN",
+      "signal": 1,
+      "confidence": 0.6,
+      "reason": "FQ1 beat EPS $4.06 vs $3.98, rev $19.4B, bookings $21.5B on AI demand, reaffirmed FY guide; +6.4% premarket",
+      "sources": [
+        "investing",
+        "edgar-8k"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "earnings-it-services",
+      "control": false
+    },
+    {
+      "symbol": "NVDA",
+      "signal": 1,
+      "confidence": 0.45,
+      "reason": "Report of ~$17B Anthropic chip-purchase talks; leads broad chip rally +5.5% premarket (AMD/INTC/AVGO up)",
+      "sources": [
+        "unusualwhales",
+        "webtrends"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.14,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "ai-chips",
+      "control": false
+    },
+    {
+      "symbol": "MRNA",
+      "signal": 1,
+      "confidence": 0.5,
+      "reason": "Moderna/Merck Phase 2 bladder-cancer vaccine positive interim, met criteria for program expansion; +~22% premarket",
+      "sources": [
+        "cnbc",
+        "bloomberg"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": 14.44,
+      "reddit_rank": 10,
+      "earnings_day": false,
+      "theme": "biotech-trial",
+      "control": false
+    },
+    {
+      "symbol": "MU",
+      "signal": 0,
+      "confidence": 0.3,
+      "reason": "Apple $8.5B memory deal (bullish) but reports earnings AH tonight = binary; +2.7% premarket",
+      "sources": [
+        "webtrends"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 2.25,
+      "reddit_rank": 3,
+      "earnings_day": true,
+      "theme": "ai-memory",
+      "control": false
+    },
+    {
+      "symbol": "GIS",
+      "signal": 0,
+      "confidence": 0.3,
+      "reason": "FQ2 EPS $1.06 beat vs $0.94 but sales $4.66B miss vs $4.71B + soft FY guide midpoint; +0.9%",
+      "sources": [
+        "blockonomi",
+        "edgar-8k"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.63,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "earnings-staples",
+      "control": false
+    },
+    {
+      "symbol": "NKE",
+      "signal": 0,
+      "confidence": 0.2,
+      "reason": "Reports after close today; YoY declines expected (EPS ~$0.39) - no pre-print catalyst",
+      "sources": [
+        "tipranks"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": 0.28,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "earnings-apparel",
+      "control": false
+    },
+    {
+      "symbol": "LEN",
+      "signal": -1,
+      "confidence": 0.55,
+      "reason": "Fiscal Q4 big miss: EPS $0.06 vs $1.93 YoY, adj $0.79 vs $1.44 est; margins crushed; -4.8% premarket",
+      "sources": [
+        "zacks",
+        "edgar-8k"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 4.52,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "earnings-homebuilder",
+      "control": false
+    },
+    {
+      "symbol": "WOLF",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 27.14
+    },
+    {
+      "symbol": "CIFR",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 11.81
+    },
+    {
+      "symbol": "GLXY",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 8.56
+    },
+    {
+      "symbol": "TEM",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 7.92
+    },
+    {
+      "symbol": "WULF",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 7.51
+    },
+    {
+      "symbol": "CMPS",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 5.78
+    },
+    {
+      "symbol": "RGNX",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 5.75
+    },
+    {
+      "symbol": "AMPX",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 5.48
+    },
+    {
+      "symbol": "SHOP",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": -5.01
+    },
+    {
+      "symbol": "BIOA",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 3.49
+    },
+    {
+      "symbol": "MRK",
+      "signal": 0,
+      "confidence": 0.0,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "control",
+      "control": true,
+      "gap_pct": 3.21
+    }
+  ]
+}
