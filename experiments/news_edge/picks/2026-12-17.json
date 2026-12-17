@@ -18,7 +18,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "earnings-retail",
-      "control": false
+      "control": false,
+      "ret_945_close": 8.86,
+      "gap_pct": 5.604
     },
     {
       "symbol": "ACN",
@@ -36,7 +38,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "earnings-it-services",
-      "control": false
+      "control": false,
+      "ret_945_close": 0.231,
+      "gap_pct": 2.746
     },
     {
       "symbol": "NVDA",
@@ -54,7 +58,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "ai-chips",
-      "control": false
+      "control": false,
+      "ret_945_close": 2.763,
+      "gap_pct": 5.989
     },
     {
       "symbol": "MRNA",
@@ -72,7 +78,9 @@
       "reddit_rank": 10,
       "earnings_day": false,
       "theme": "biotech-trial",
-      "control": false
+      "control": false,
+      "ret_945_close": -3.712,
+      "gap_pct": 18.189
     },
     {
       "symbol": "MU",
@@ -89,7 +97,9 @@
       "reddit_rank": 3,
       "earnings_day": true,
       "theme": "ai-memory",
-      "control": false
+      "control": false,
+      "ret_945_close": 4.28,
+      "gap_pct": 1.905
     },
     {
       "symbol": "GIS",
@@ -107,7 +117,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "earnings-staples",
-      "control": false
+      "control": false,
+      "ret_945_close": 0.473,
+      "gap_pct": 0.215
     },
     {
       "symbol": "NKE",
@@ -124,7 +136,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "earnings-apparel",
-      "control": false
+      "control": false,
+      "ret_945_close": 1.116,
+      "gap_pct": 0.417
     },
     {
       "symbol": "LEN",
@@ -142,7 +156,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "earnings-homebuilder",
-      "control": false
+      "control": false,
+      "ret_945_close": 1.084,
+      "gap_pct": -7.542
     },
     {
       "symbol": "WOLF",
@@ -158,7 +174,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 27.14
+      "gap_pct": 27.14,
+      "ret_945_close": 4.723
     },
     {
       "symbol": "CIFR",
@@ -174,7 +191,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 11.81
+      "gap_pct": 11.81,
+      "ret_945_close": -4.639
     },
     {
       "symbol": "GLXY",
@@ -190,7 +208,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 8.56
+      "gap_pct": 8.56,
+      "ret_945_close": 5.192
     },
     {
       "symbol": "TEM",
@@ -206,7 +225,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 7.92
+      "gap_pct": 7.92,
+      "ret_945_close": 5.008
     },
     {
       "symbol": "WULF",
@@ -222,7 +242,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 7.51
+      "gap_pct": 7.51,
+      "ret_945_close": -3.603
     },
     {
       "symbol": "CMPS",
@@ -238,7 +259,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 5.78
+      "gap_pct": 5.78,
+      "ret_945_close": 9.25
     },
     {
       "symbol": "RGNX",
@@ -254,7 +276,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 5.75
+      "gap_pct": 5.75,
+      "ret_945_close": 5.972
     },
     {
       "symbol": "AMPX",
@@ -270,7 +293,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 5.48
+      "gap_pct": 5.48,
+      "ret_945_close": -2.261
     },
     {
       "symbol": "SHOP",
@@ -286,7 +310,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": -5.01
+      "gap_pct": -5.01,
+      "ret_945_close": 2.621
     },
     {
       "symbol": "BIOA",
@@ -302,7 +327,8 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 3.49
+      "gap_pct": 3.49,
+      "ret_945_close": -1.36
     },
     {
       "symbol": "MRK",
@@ -318,7 +344,9 @@
       "earnings_day": false,
       "theme": "control",
       "control": true,
-      "gap_pct": 3.21
+      "gap_pct": 3.21,
+      "ret_945_close": 0.08
     }
-  ]
+  ],
+  "outcomes_at": "2026-12-17T16:05:07-05:00"
 }
