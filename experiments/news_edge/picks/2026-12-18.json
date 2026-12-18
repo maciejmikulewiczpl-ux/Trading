@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-18",
+  "logged_at": "2026-12-18T09:36:58-05:00",
+  "picks": [
+    {
+      "symbol": "DRI",
+      "signal": 1,
+      "confidence": 0.6,
+      "reason": "Darden Q2: raised FY EPS+revenue guidance, total sales +6% to $3.29B; +3.2% premarket",
+      "sources": [
+        "edgar-8k",
+        "cnbc",
+        "unusualwhales"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "restaurants",
+      "control": false
+    },
+    {
+      "symbol": "NKE",
+      "signal": -1,
+      "confidence": 0.55,
+      "reason": "Nike fiscal Q2 revenue fell 11%; disappointing results, -2.9% premarket",
+      "sources": [
+        "cnbc",
+        "unusualwhales"
+      ],
+      "source_signals": {
+        "stocktwits": -1
+      },
+      "premarket_rvol": 1.07,
+      "reddit_rank": 10,
+      "earnings_day": true,
+      "theme": "apparel",
+      "control": false
+    },
+    {
+      "symbol": "NVO",
+      "signal": 1,
+      "confidence": 0.55,
+      "reason": "FDA approval of Glemway, first dual GLP-1+amylin weight-loss drug; fresh regulatory catalyst",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "glp1",
+      "control": false
+    },
+    {
+      "symbol": "GRAL",
+      "signal": -1,
+      "confidence": 0.5,
+      "reason": "Upsized dilutive common-stock offering to $350M priced $91-94 (below mkt); -8.5% despite Galleri FDA approval",
+      "sources": [
+        "websearch"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "dilution",
+      "control": false
+    },
+    {
+      "symbol": "ACN",
+      "signal": 1,
+      "confidence": 0.45,
+      "reason": "Dual analyst upgrades (William Blair + Jefferies) citing cyber growth + AI-led spending",
+      "sources": [
+        "websearch"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "ai-consulting",
+      "control": false
+    },
+    {
+      "symbol": "AAL",
+      "signal": 1,
+      "confidence": 0.4,
+      "reason": "Raymond James upgrade; strong crowd (ST 92% bull). Sector drag from FAA ground stop on Alaska",
+      "sources": [
+        "websearch",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "airlines",
+      "control": false
+    },
+    {
+      "symbol": "CCL",
+      "signal": 1,
+      "confidence": 0.5,
+      "reason": "Carnival reported earnings pre-mkt (confirmed) + crude drop on Iran de-escalation; +3.1% premarket, ST 83% bull",
+      "sources": [
+        "edgar-8k",
+        "benzinga",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": true,
+      "theme": "cruise",
+      "control": false
+    },
+    {
+      "symbol": "MU",
+      "signal": 0,
+      "confidence": 0.3,
+      "reason": "Micron earnings: rev beat but cautious guidance (slowing phone/laptop shipments), -5.6%; partly offset by Apple $8.5B deal. Mixed",
+      "sources": [
+        "edgar-8k",
+        "cnbc"
+      ],
+      "source_signals": {
+        "stocktwits": 0
+      },
+      "premarket_rvol": 1.43,
+      "reddit_rank": 1,
+      "earnings_day": true,
+      "theme": "memory-chips",
+      "control": false
+    },
+    {
+      "symbol": "ASTS",
+      "signal": 0,
+      "confidence": 0.25,
+      "reason": "8-K filed pre-mkt, content unconfirmed; heavy StockTwits crowding (78% bull) = crowding flag, no named catalyst",
+      "sources": [
+        "edgar-8k",
+        "stocktwits"
+      ],
+      "source_signals": {
+        "stocktwits": 1
+      },
+      "premarket_rvol": 0.0,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": "satellite",
+      "control": false
+    },
+    {
+      "symbol": "MU",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -7.49
+    },
+    {
+      "symbol": "IPO",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 6.98
+    },
+    {
+      "symbol": "DRTS",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 5.13
+    },
+    {
+      "symbol": "CCL",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 4.29
+    },
+    {
+      "symbol": "NKE",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -3.94
+    },
+    {
+      "symbol": "SHAZ",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": 3.31
+    },
+    {
+      "symbol": "SLV",
+      "signal": 0,
+      "confidence": 0.5,
+      "reason": "mechanical >3% gapper",
+      "sources": [
+        "control"
+      ],
+      "source_signals": {},
+      "premarket_rvol": null,
+      "reddit_rank": null,
+      "earnings_day": false,
+      "theme": null,
+      "control": true,
+      "gap_pct": -3.0
+    }
+  ]
+}
