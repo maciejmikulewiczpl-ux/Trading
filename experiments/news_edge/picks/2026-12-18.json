@@ -19,7 +19,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "restaurants",
-      "control": false
+      "control": false,
+      "ret_945_close": 0.858,
+      "gap_pct": 6.215
     },
     {
       "symbol": "NKE",
@@ -37,7 +39,9 @@
       "reddit_rank": 10,
       "earnings_day": true,
       "theme": "apparel",
-      "control": false
+      "control": false,
+      "ret_945_close": -0.047,
+      "gap_pct": -2.849
     },
     {
       "symbol": "NVO",
@@ -55,7 +59,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "glp1",
-      "control": false
+      "control": false,
+      "ret_945_close": -0.722,
+      "gap_pct": -1.057
     },
     {
       "symbol": "GRAL",
@@ -72,7 +78,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "dilution",
-      "control": false
+      "control": false,
+      "ret_945_close": -1.949,
+      "gap_pct": -1.374
     },
     {
       "symbol": "ACN",
@@ -89,7 +97,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "ai-consulting",
-      "control": false
+      "control": false,
+      "ret_945_close": 2.561,
+      "gap_pct": 2.443
     },
     {
       "symbol": "AAL",
@@ -107,7 +117,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "airlines",
-      "control": false
+      "control": false,
+      "ret_945_close": 1.232,
+      "gap_pct": 0.0
     },
     {
       "symbol": "CCL",
@@ -126,7 +138,9 @@
       "reddit_rank": null,
       "earnings_day": true,
       "theme": "cruise",
-      "control": false
+      "control": false,
+      "ret_945_close": 3.432,
+      "gap_pct": 2.437
     },
     {
       "symbol": "MU",
@@ -144,7 +158,9 @@
       "reddit_rank": 1,
       "earnings_day": true,
       "theme": "memory-chips",
-      "control": false
+      "control": false,
+      "ret_945_close": 2.059,
+      "gap_pct": -7.501
     },
     {
       "symbol": "ASTS",
@@ -162,7 +178,9 @@
       "reddit_rank": null,
       "earnings_day": false,
       "theme": "satellite",
-      "control": false
+      "control": false,
+      "ret_945_close": 7.094,
+      "gap_pct": -2.813
     },
     {
       "symbol": "MU",
@@ -178,7 +196,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -7.49
+      "gap_pct": -7.49,
+      "ret_945_close": 2.059
     },
     {
       "symbol": "IPO",
@@ -194,7 +213,9 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 6.98
+      "gap_pct": 6.98,
+      "ret_945_close": null,
+      "outcome_error": "single positional indexer is out-of-bounds"
     },
     {
       "symbol": "DRTS",
@@ -210,7 +231,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 5.13
+      "gap_pct": 5.13,
+      "ret_945_close": -0.952
     },
     {
       "symbol": "CCL",
@@ -226,7 +248,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 4.29
+      "gap_pct": 4.29,
+      "ret_945_close": 3.432
     },
     {
       "symbol": "NKE",
@@ -242,7 +265,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -3.94
+      "gap_pct": -3.94,
+      "ret_945_close": -0.047
     },
     {
       "symbol": "SHAZ",
@@ -258,7 +282,8 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": 3.31
+      "gap_pct": 3.31,
+      "ret_945_close": -2.567
     },
     {
       "symbol": "SLV",
@@ -274,7 +299,9 @@
       "earnings_day": false,
       "theme": null,
       "control": true,
-      "gap_pct": -3.0
+      "gap_pct": -3.0,
+      "ret_945_close": 0.969
     }
-  ]
+  ],
+  "outcomes_at": "2026-12-18T16:05:07-05:00"
 }
