@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-18",
+  "logged_at": "2026-12-18T12:32:58-05:00",
+  "recs": [
+    {
+      "symbol": "ACN",
+      "action": "trim",
+      "catalyst_changed": true,
+      "confidence": 0.55,
+      "reason": "FQ1 beat (EPS 4.06 vs 3.93, bookings 21.5B) but company CUT FY27 EPS guide to 14.11-14.53 from 14.39-14.81, below 14.67 consensus -> stock closed -3.1% on 12-17; recovered to +4.9% today. Quarter beat intact but forward guide cut below Street = partial thesis damage -> trim into the bounce, not full exit.",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/articles/accenture-acn-stock-falls-despite-231633061.html",
+        "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64288305/accenture-analysts-revise-their-forecasts-following-q1-results"
+      ],
+      "px_at_reeval": 225.28,
+      "upl_pct_at_reeval": 4.91
+    },
+    {
+      "symbol": "CCL",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.8,
+      "reason": "Q4 adj EPS 0.24 vs 0.25 slight miss but RECORD FY revenue 27.7B, record Q4 customer deposits 7.7B, 33% dividend hike, upbeat 2027 outlook -> stock +6.8% today. Morning catalyst played out net positive; thesis intact.",
+      "sources": [
+        "https://www.zacks.com/stock/news/3047947/carnival-q4-earnings-beat-estimates-on-demand-and-cost-control",
+        "https://www.marketbeat.com/instant-alerts/price-carnival-nyse-ccl-shares-gap-up-after-strong-earnings-2026-12-18/"
+      ],
+      "px_at_reeval": 31.345,
+      "upl_pct_at_reeval": 3.08
+    },
+    {
+      "symbol": "DRI",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.8,
+      "reason": "Q2 total sales +6% to 3.29B beat, blended same-restaurant sales +3%, Olive Garden momentum + exclusive Uber deal -> stock +7% to new 52-wk high. EPS 2.21 slight miss vs 2.26 but market focused on top-line/comps; thesis intact.",
+      "sources": [
+        "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal",
+        "https://www.gurufocus.com/news/9263968/darden-dri-q2-revenue-beats-samerestaurant-sales-up-3"
+      ],
+      "px_at_reeval": 248.545,
+      "upl_pct_at_reeval": 1.83
+    },
+    {
+      "symbol": "JBL",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.85,
+      "reason": "Q1 FY27 blowout (rev +51% to 12.55B, core EPS 4.96 vs 4.03) 12-16, raised FY27 rev guide to 50.4B + EPS 22.25, AI rev expected +92% -> stock +20%. No fresh negative; extended but catalyst strongly intact (do not exit on price).",
+      "sources": [
+        "https://www.zacks.com/stock/news/3047087/jbl-q1-earnings-call-highlights-ai-growth-and-raised-outlook",
+        "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/"
+      ],
+      "px_at_reeval": 316.3683,
+      "upl_pct_at_reeval": 16.31
+    },
+    {
+      "symbol": "KMX",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.85,
+      "reason": "Q3 12-17 beat: adj EPS 0.76 vs ~0.40 est, rev +15% to 6.68B, retail used units +14.4%, raised FY27 margin outlook -> stock +17%. No fresh negative; turnaround catalyst intact (do not exit on price).",
+      "sources": [
+        "https://www.gurufocus.com/news/9261347/carmax-kmx-q3-earnings-beat-estimates-as-retail-used-units-rise-144",
+        "https://247wallst.com/investing/etf/2026/12/17/carmax-surged-14-after-an-earnings-beat-the-stock-makes-up-about-1-of-the-spdr-sp-retail-etf/"
+      ],
+      "px_at_reeval": 60.63,
+      "upl_pct_at_reeval": 17.21
+    },
+    {
+      "symbol": "NVO",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.7,
+      "reason": "FDA approved next-gen obesity drug Glemway (cagrisema) evening 12-17 = POSITIVE catalyst, intact. Stock -4% today is a 'sell-the-news' reaction on an anticipated approval, not a new negative. Rule: do not exit on price action alone (bad reactions often bounce).",
+      "sources": [
+        "https://news.jkn.co.kr/editions/english/post/1177201",
+        "https://www.tokenpost.com/news/investing/78337"
+      ],
+      "px_at_reeval": 38.885,
+      "upl_pct_at_reeval": 0.27
+    },
+    {
+      "symbol": "STM",
+      "action": "hold",
+      "catalyst_changed": false,
+      "confidence": 0.75,
+      "reason": "Second multibillion-dollar AWS laser-for-AI-datacenters deal announced 12-16 (AWS warrants up to 13.6M shares) -> stock +6-7%, +17.6% on week. 'Overvalued vs GF Value' is analyst opinion, not a dated negative development. Catalyst intact.",
+      "sources": [
+        "https://www.gurufocus.com/news/9259474/stmicroelectronics-stm-shares-rise-7-on-multibilliondollar-amazon-deal",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64194306/stmicroelectronics-lands-another-multibillion-dollar-amazon-ai-deal"
+      ],
+      "px_at_reeval": 46.775,
+      "upl_pct_at_reeval": 7.94
+    }
+  ]
+}
