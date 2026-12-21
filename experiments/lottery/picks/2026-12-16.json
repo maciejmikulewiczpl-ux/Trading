@@ -34,7 +34,7 @@
       "combined_score": 0.6761,
       "ret_945_close": 2.279,
       "ret_1d": 6.107,
-      "ret_3d": null
+      "ret_3d": 9.828
     },
     {
       "symbol": "AMD",
@@ -66,7 +66,7 @@
       "combined_score": 0.5035,
       "ret_945_close": 4.982,
       "ret_1d": 11.724,
-      "ret_3d": null
+      "ret_3d": 11.231
     },
     {
       "symbol": "ANTD",
@@ -98,7 +98,7 @@
       "combined_score": 0.4476,
       "ret_945_close": 0.725,
       "ret_1d": -8.661,
-      "ret_3d": null
+      "ret_3d": -26.429
     },
     {
       "symbol": "ARKK",
@@ -127,7 +127,7 @@
       "combined_score": 0.0,
       "ret_945_close": 1.554,
       "ret_1d": 5.491,
-      "ret_3d": null
+      "ret_3d": 9.123
     },
     {
       "symbol": "ATER",
@@ -158,7 +158,7 @@
       "combined_score": null,
       "ret_945_close": 7.143,
       "ret_1d": 26.728,
-      "ret_3d": null
+      "ret_3d": 56.221
     },
     {
       "symbol": "BCRX",
@@ -190,7 +190,7 @@
       "combined_score": 0.4822,
       "ret_945_close": -5.801,
       "ret_1d": 3.9,
-      "ret_3d": null
+      "ret_3d": -1.95
     },
     {
       "symbol": "BYND",
@@ -227,7 +227,7 @@
       "combined_score": 0.8278,
       "ret_945_close": -10.758,
       "ret_1d": -2.525,
-      "ret_3d": null
+      "ret_3d": -7.635
     },
     {
       "symbol": "CAG",
@@ -258,7 +258,7 @@
       "combined_score": 0.25,
       "ret_945_close": -1.372,
       "ret_1d": -0.231,
-      "ret_3d": null
+      "ret_3d": -1.46
     },
     {
       "symbol": "CPNG",
@@ -287,7 +287,7 @@
       "combined_score": 0.2989,
       "ret_945_close": 1.989,
       "ret_1d": -0.932,
-      "ret_3d": null
+      "ret_3d": 4.208
     },
     {
       "symbol": "DECK",
@@ -318,7 +318,7 @@
       "combined_score": 0.3125,
       "ret_945_close": 0.932,
       "ret_1d": 0.779,
-      "ret_3d": null
+      "ret_3d": 2.498
     },
     {
       "symbol": "DJT",
@@ -350,7 +350,7 @@
       "combined_score": 0.21,
       "ret_945_close": 4.819,
       "ret_1d": -5.281,
-      "ret_3d": null
+      "ret_3d": -11.056
     },
     {
       "symbol": "DKNG",
@@ -382,7 +382,7 @@
       "combined_score": 0.7997,
       "ret_945_close": -2.699,
       "ret_1d": 8.256,
-      "ret_3d": null
+      "ret_3d": 10.998
     },
     {
       "symbol": "DOW",
@@ -414,7 +414,7 @@
       "combined_score": 0.5596,
       "ret_945_close": 0.804,
       "ret_1d": 2.956,
-      "ret_3d": null
+      "ret_3d": 4.355
     },
     {
       "symbol": "EXK",
@@ -446,7 +446,7 @@
       "combined_score": 0.5857,
       "ret_945_close": 2.69,
       "ret_1d": 6.234,
-      "ret_3d": null
+      "ret_3d": 12.725
     },
     {
       "symbol": "FRVO",
@@ -477,7 +477,7 @@
       "combined_score": 0.4583,
       "ret_945_close": 3.459,
       "ret_1d": 9.267,
-      "ret_3d": null
+      "ret_3d": 7.455
     },
     {
       "symbol": "GME",
@@ -509,7 +509,7 @@
       "combined_score": 0.6177,
       "ret_945_close": -0.358,
       "ret_1d": 1.871,
-      "ret_3d": null
+      "ret_3d": -2.566
     },
     {
       "symbol": "GOOG",
@@ -540,7 +540,7 @@
       "combined_score": 0.5112,
       "ret_945_close": 1.584,
       "ret_1d": 5.142,
-      "ret_3d": null
+      "ret_3d": 9.174
     },
     {
       "symbol": "INSM",
@@ -569,7 +569,7 @@
       "combined_score": 0.1839,
       "ret_945_close": -0.088,
       "ret_1d": 0.218,
-      "ret_3d": null
+      "ret_3d": 0.106
     },
     {
       "symbol": "KDK",
@@ -600,7 +600,7 @@
       "combined_score": null,
       "ret_945_close": -7.074,
       "ret_1d": 2.439,
-      "ret_3d": null
+      "ret_3d": 2.091
     },
     {
       "symbol": "LAES",
@@ -631,7 +631,7 @@
       "combined_score": null,
       "ret_945_close": -2.769,
       "ret_1d": -3.183,
-      "ret_3d": null
+      "ret_3d": -1.173
     },
     {
       "symbol": "LYB",
@@ -660,7 +660,7 @@
       "combined_score": 0.2299,
       "ret_945_close": -2.848,
       "ret_1d": 3.7,
-      "ret_3d": null
+      "ret_3d": 5.416
     },
     {
       "symbol": "MDT",
@@ -689,7 +689,7 @@
       "combined_score": 0.3534,
       "ret_945_close": 0.952,
       "ret_1d": -1.09,
-      "ret_3d": null
+      "ret_3d": -1.863
     },
     {
       "symbol": "NRXP",
@@ -720,7 +720,7 @@
       "combined_score": null,
       "ret_945_close": -2.35,
       "ret_1d": -1.991,
-      "ret_3d": null
+      "ret_3d": 11.947
     },
     {
       "symbol": "NVDA",
@@ -751,7 +751,7 @@
       "combined_score": 0.4009,
       "ret_945_close": 1.037,
       "ret_1d": 11.966,
-      "ret_3d": null
+      "ret_3d": 14.944
     },
     {
       "symbol": "NVO",
@@ -780,7 +780,7 @@
       "combined_score": 0.3894,
       "ret_945_close": 0.076,
       "ret_1d": 1.553,
-      "ret_3d": null
+      "ret_3d": -3.687
     },
     {
       "symbol": "NYT",
@@ -813,7 +813,7 @@
       "combined_score": 0.5333,
       "ret_945_close": 2.44,
       "ret_1d": -0.081,
-      "ret_3d": null
+      "ret_3d": 3.486
     },
     {
       "symbol": "PEP",
@@ -844,7 +844,7 @@
       "combined_score": 0.2007,
       "ret_945_close": 0.762,
       "ret_1d": 0.287,
-      "ret_3d": null
+      "ret_3d": 0.514
     },
     {
       "symbol": "PPCB",
@@ -875,7 +875,7 @@
       "combined_score": null,
       "ret_945_close": 4.52,
       "ret_1d": 20.442,
-      "ret_3d": null
+      "ret_3d": 24.033
     },
     {
       "symbol": "PRAX",
@@ -909,7 +909,7 @@
       "combined_score": 0.723,
       "ret_945_close": -1.616,
       "ret_1d": 1.613,
-      "ret_3d": null
+      "ret_3d": -4.556
     },
     {
       "symbol": "QQQ",
@@ -940,7 +940,7 @@
       "combined_score": 0.34,
       "ret_945_close": 1.191,
       "ret_1d": 4.463,
-      "ret_3d": null
+      "ret_3d": 6.095
     },
     {
       "symbol": "RDDT",
@@ -972,7 +972,7 @@
       "combined_score": 0.5362,
       "ret_945_close": 0.303,
       "ret_1d": 2.77,
-      "ret_3d": null
+      "ret_3d": 15.966
     },
     {
       "symbol": "ROP",
@@ -1001,7 +1001,7 @@
       "combined_score": 0.431,
       "ret_945_close": 1.032,
       "ret_1d": -0.001,
-      "ret_3d": null
+      "ret_3d": 1.201
     },
     {
       "symbol": "SCHW",
@@ -1032,7 +1032,7 @@
       "combined_score": 0.2232,
       "ret_945_close": -0.062,
       "ret_1d": 2.782,
-      "ret_3d": null
+      "ret_3d": 5.05
     },
     {
       "symbol": "SHEL",
@@ -1061,7 +1061,7 @@
       "combined_score": 0.023,
       "ret_945_close": -0.606,
       "ret_1d": 3.323,
-      "ret_3d": null
+      "ret_3d": 6.59
     },
     {
       "symbol": "SOXL",
@@ -1093,7 +1093,7 @@
       "combined_score": 0.3834,
       "ret_945_close": 7.433,
       "ret_1d": 26.518,
-      "ret_3d": null
+      "ret_3d": 23.044
     },
     {
       "symbol": "SOXS",
@@ -1125,7 +1125,7 @@
       "combined_score": 0.4412,
       "ret_945_close": -9.909,
       "ret_1d": -26.648,
-      "ret_3d": null
+      "ret_3d": -24.602
     },
     {
       "symbol": "SPCX",
@@ -1156,7 +1156,7 @@
       "combined_score": 0.4575,
       "ret_945_close": -1.345,
       "ret_1d": 3.582,
-      "ret_3d": null
+      "ret_3d": 3.167
     },
     {
       "symbol": "SSTK",
@@ -1187,7 +1187,7 @@
       "combined_score": null,
       "ret_945_close": -2.5,
       "ret_1d": 11.111,
-      "ret_3d": null
+      "ret_3d": 25.397
     },
     {
       "symbol": "TEAM",
@@ -1216,7 +1216,7 @@
       "combined_score": 0.2069,
       "ret_945_close": -2.623,
       "ret_1d": 5.229,
-      "ret_3d": null
+      "ret_3d": 5.756
     },
     {
       "symbol": "TLT",
@@ -1247,7 +1247,7 @@
       "combined_score": 0.4701,
       "ret_945_close": -0.128,
       "ret_1d": -1.311,
-      "ret_3d": null
+      "ret_3d": -2.033
     },
     {
       "symbol": "U",
@@ -1276,7 +1276,7 @@
       "combined_score": 0.1805,
       "ret_945_close": 0.323,
       "ret_1d": 2.003,
-      "ret_3d": null
+      "ret_3d": 16.523
     },
     {
       "symbol": "UNG",
@@ -1307,7 +1307,7 @@
       "combined_score": 0.2552,
       "ret_945_close": -0.455,
       "ret_1d": -6.25,
-      "ret_3d": null
+      "ret_3d": -7.117
     },
     {
       "symbol": "UP",
@@ -1340,7 +1340,7 @@
       "combined_score": 0.5078,
       "ret_945_close": -10.0,
       "ret_1d": 4.95,
-      "ret_3d": null
+      "ret_3d": 1.485
     },
     {
       "symbol": "VKTX",
@@ -1371,7 +1371,7 @@
       "combined_score": 0.4016,
       "ret_945_close": -0.572,
       "ret_1d": 1.776,
-      "ret_3d": null
+      "ret_3d": -28.325
     },
     {
       "symbol": "WMT",
@@ -1400,7 +1400,7 @@
       "combined_score": 0.1954,
       "ret_945_close": -0.764,
       "ret_1d": 0.62,
-      "ret_3d": null
+      "ret_3d": 1.877
     },
     {
       "symbol": "WULF",
@@ -1432,7 +1432,7 @@
       "combined_score": 0.4374,
       "ret_945_close": 5.208,
       "ret_1d": 2.636,
-      "ret_3d": null
+      "ret_3d": 3.133
     },
     {
       "symbol": "XERS",
@@ -1461,7 +1461,7 @@
       "combined_score": 0.4659,
       "ret_945_close": -0.718,
       "ret_1d": 2.891,
-      "ret_3d": null
+      "ret_3d": 3.44
     },
     {
       "symbol": "YOU",
@@ -1492,9 +1492,9 @@
       "combined_score": 0.5567,
       "ret_945_close": 1.367,
       "ret_1d": -0.599,
-      "ret_3d": null
+      "ret_3d": 8.684
     }
   ],
   "scored_at": "2026-12-16T16:10:05-05:00",
-  "backfilled_at": "2026-12-18T16:10:06-05:00"
+  "backfilled_at": "2026-12-21T16:36:52-05:00"
 }
