@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-22T08:17:30-05:00",
+  "date": "2026-12-23",
+  "generated": "2026-12-23T08:17:59-05:00",
   "probs_asof": "2026-06-30",
   "surge_pct": 0.3,
   "fwd_days": 10,
@@ -26,7 +26,7 @@
       "extended": false,
       "pos_in_range": 0.618,
       "tightness": 0.41,
-      "market_cap": 8140098578.678421,
+      "market_cap": 7648083896.129999,
       "in_band": false,
       "dollar_vol": 151467956.0,
       "liquid": true,
@@ -35,7 +35,7 @@
       "p_up": 0.1307,
       "p_down": 0.0368,
       "why": "vol building 2.1x, 19% short",
-      "days_to_catalyst": 68,
+      "days_to_catalyst": 67,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -57,13 +57,13 @@
           "title": "A Study to Evaluate the Efficacy and Safety of"
         }
       ],
-      "insider_buys": 86,
-      "insider_usd": 181327230.0,
-      "insider_recent": "2026-11-06",
+      "insider_buys": 92,
+      "insider_usd": 345127230.0,
+      "insider_recent": "2026-12-22",
       "conviction": "HIGH",
       "stop": 87.97,
       "trail_pct": 28,
-      "structure": "Phase 3 ~68d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
+      "structure": "Phase 3 ~67d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     },
     {
       "cash_runway_months": null,
@@ -77,7 +77,7 @@
       "extended": false,
       "pos_in_range": 0.665,
       "tightness": 0.244,
-      "market_cap": 9858616785.44172,
+      "market_cap": 9942504060.06,
       "in_band": false,
       "dollar_vol": 201073005.0,
       "liquid": true,
@@ -86,7 +86,7 @@
       "p_up": 0.1307,
       "p_down": 0.0368,
       "why": "vol building 2.0x, +2% 5d, 27% short",
-      "days_to_catalyst": 99,
+      "days_to_catalyst": 98,
       "nearest_phase": "PHASE2",
       "exit_by": "2027-03-24",
       "cat_quality": "phase2",
@@ -114,7 +114,7 @@
       "conviction": "MED",
       "stop": 48.91,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~99d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-24 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~98d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-24 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -128,7 +128,7 @@
       "extended": false,
       "pos_in_range": 0.788,
       "tightness": 0.202,
-      "market_cap": 10323412495.945312,
+      "market_cap": 10255996491.84,
       "in_band": false,
       "dollar_vol": 90942856.0,
       "liquid": true,
@@ -137,7 +137,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "vol building 1.3x, 16% short",
-      "days_to_catalyst": 68,
+      "days_to_catalyst": 67,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-02-21",
       "cat_quality": "phase2",
@@ -160,7 +160,7 @@
       "conviction": "MED",
       "stop": 261.28,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~68d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~67d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-02-21 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 86.6,
@@ -174,7 +174,7 @@
       "extended": false,
       "pos_in_range": 0.813,
       "tightness": 0.528,
-      "market_cap": 4851235504.911518,
+      "market_cap": 4833699466.75,
       "in_band": false,
       "dollar_vol": 58563765.0,
       "liquid": true,
@@ -183,7 +183,7 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.6x, +15% 5d, 8% short",
-      "days_to_catalyst": 100,
+      "days_to_catalyst": 99,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-25",
       "cat_quality": "phase2",
@@ -201,7 +201,7 @@
       "conviction": "MED",
       "stop": 29.05,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~100d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-25 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~99d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-25 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": 7.3,
@@ -215,7 +215,7 @@
       "extended": false,
       "pos_in_range": 0.888,
       "tightness": 0.259,
-      "market_cap": 1986500061.9914322,
+      "market_cap": 1965096031.0400002,
       "in_band": true,
       "dollar_vol": 51853912.0,
       "liquid": true,
@@ -224,7 +224,7 @@
       "p_up": 0.0564,
       "p_down": 0.02,
       "why": "coiled near range-top, +6% 5d, 18% short",
-      "days_to_catalyst": 37,
+      "days_to_catalyst": 36,
       "nearest_phase": "PHASE3",
       "exit_by": null,
       "cat_quality": "phase3",
@@ -252,7 +252,7 @@
       "conviction": "MED",
       "stop": 14.62,
       "trail_pct": 28,
-      "structure": "Phase 3 ~37d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
+      "structure": "Phase 3 ~36d - largely PRICED IN + binary gap-down risk if it misses. Not a clean run-up."
     },
     {
       "cash_runway_months": 18.5,
@@ -266,7 +266,7 @@
       "extended": false,
       "pos_in_range": 0.403,
       "tightness": 0.545,
-      "market_cap": 1549529961.8281078,
+      "market_cap": 1459702094.4999998,
       "in_band": true,
       "dollar_vol": 89017119.0,
       "liquid": true,
@@ -307,7 +307,7 @@
       "extended": false,
       "pos_in_range": 0.833,
       "tightness": 0.209,
-      "market_cap": 3483523670.7629814,
+      "market_cap": 3438550771.05,
       "in_band": false,
       "dollar_vol": 48662018.0,
       "liquid": true,
@@ -358,7 +358,7 @@
       "extended": false,
       "pos_in_range": 0.709,
       "tightness": 0.252,
-      "market_cap": 979810128.4007359,
+      "market_cap": 935171882.2,
       "in_band": true,
       "dollar_vol": 7125346.0,
       "liquid": true,
@@ -411,7 +411,7 @@
       "extended": true,
       "pos_in_range": 0.882,
       "tightness": 0.502,
-      "market_cap": 11191699507.585907,
+      "market_cap": 10990047516.000002,
       "in_band": false,
       "dollar_vol": 160484541.0,
       "liquid": true,
@@ -432,14 +432,14 @@
           "title": "A Study to Evaluate the Efficacy and Safety of"
         },
         {
-          "date": "2027-06",
+          "date": "2027-09",
           "phase": "PHASE3",
-          "title": "A Study to Evaluate the Efficacy, Safety and T"
+          "title": "Long-term Safety Extension Study of OLZ/SAM in"
         },
         {
-          "date": "2027-07",
-          "phase": "PHASE2",
-          "title": "A Study to Evaluate Safety and Efficacy of ALK"
+          "date": "2027-12",
+          "phase": "PHASE3",
+          "title": "Study to Evaluate Weight Gain as Assessed by C"
         }
       ],
       "insider_buys": 0,
@@ -462,7 +462,7 @@
       "extended": true,
       "pos_in_range": 1.0,
       "tightness": 0.494,
-      "market_cap": 5605741939.336567,
+      "market_cap": 5636676079.700001,
       "in_band": false,
       "dollar_vol": 88757728.0,
       "liquid": true,
@@ -471,7 +471,7 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.6x, +30% 5d, 25% short",
-      "days_to_catalyst": 129,
+      "days_to_catalyst": 128,
       "nearest_phase": "PHASE1",
       "exit_by": null,
       "cat_quality": "phase1_weak",
@@ -499,7 +499,7 @@
       "conviction": "LOW",
       "stop": 19.03,
       "trail_pct": 28,
-      "structure": "Phase 1 only ~129d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
+      "structure": "Phase 1 only ~128d - SAFETY/dosage (~3% avg uplift). WEAK run-up - skip unless it's a platform play. NOT the Phase-2 efficacy setup."
     },
     {
       "cash_runway_months": 86.6,
@@ -513,7 +513,7 @@
       "extended": false,
       "pos_in_range": 0.813,
       "tightness": 0.528,
-      "market_cap": 4851235504.911518,
+      "market_cap": 4833699466.75,
       "in_band": false,
       "dollar_vol": 58563765.0,
       "liquid": true,
@@ -522,7 +522,7 @@
       "p_up": 0.1034,
       "p_down": 0.0332,
       "why": "vol building 1.6x, +15% 5d, 8% short",
-      "days_to_catalyst": 100,
+      "days_to_catalyst": 99,
       "nearest_phase": "PHASE1,PHASE2",
       "exit_by": "2027-03-25",
       "cat_quality": "phase2",
@@ -540,7 +540,7 @@
       "conviction": "MED",
       "stop": 29.05,
       "trail_pct": 28,
-      "structure": "RUN-UP PLAY (Phase 2 efficacy ~100d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-25 (~1wk BEFORE data); don't hold the binary."
+      "structure": "RUN-UP PLAY (Phase 2 efficacy ~99d = the sweet spot) - buy the run-up, TARGET EXIT ~2027-03-25 (~1wk BEFORE data); don't hold the binary."
     },
     {
       "cash_runway_months": null,
@@ -554,7 +554,7 @@
       "extended": true,
       "pos_in_range": 1.0,
       "tightness": 0.296,
-      "market_cap": 4880436789.8535,
+      "market_cap": 4527086441.76,
       "in_band": false,
       "dollar_vol": 147909823.0,
       "liquid": true,
@@ -589,7 +589,7 @@
       "extended": true,
       "pos_in_range": 0.966,
       "tightness": 0.501,
-      "market_cap": 2396995101.014282,
+      "market_cap": 2364110673.32,
       "in_band": false,
       "dollar_vol": 24193464.0,
       "liquid": true,
@@ -610,9 +610,9 @@
           "title": "A Study to Evaluate DMR-001 in Participants Wi"
         }
       ],
-      "insider_buys": 1,
-      "insider_usd": 252875.0,
-      "insider_recent": "2026-09-28",
+      "insider_buys": 2,
+      "insider_usd": 10252865.0,
+      "insider_recent": "2026-12-22",
       "conviction": "MED",
       "stop": 25.15,
       "trail_pct": 28,
@@ -630,7 +630,7 @@
       "extended": false,
       "pos_in_range": 0.883,
       "tightness": 0.306,
-      "market_cap": 9267041819.223083,
+      "market_cap": 9449117697.6,
       "in_band": false,
       "dollar_vol": 200047515.0,
       "liquid": true,
@@ -681,7 +681,7 @@
       "extended": false,
       "pos_in_range": 0.893,
       "tightness": 0.39,
-      "market_cap": 7178927404.828323,
+      "market_cap": 6906165768.92,
       "in_band": false,
       "dollar_vol": 131141460.0,
       "liquid": true,
@@ -732,9 +732,9 @@
       "extended": false,
       "pos_in_range": 0.685,
       "tightness": 0.32,
-      "market_cap": 99399190200.26627,
+      "market_cap": 100876055277.25,
       "in_band": false,
-      "dollar_vol": 2598357703.0,
+      "dollar_vol": 2598507556.0,
       "liquid": true,
       "short_pct": 0.090100005,
       "bucket_label": "baseline",
