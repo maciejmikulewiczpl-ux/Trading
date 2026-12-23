@@ -144,3 +144,4 @@ entry_date,exit_date,symbol,entry_px,exit_px,ret_pct,days,exit_reason
 2026-12-11,2026-12-18,KO,94.16,93.39,-0.82,5,bounce
 2026-12-16,2026-12-18,DIS,126.22,129.12,2.3,2,bounce
 2026-12-15,2026-12-21,ABBV,280.48,287.3,2.43,4,bounce
+2026-12-18,2026-12-23,LLY,1316.21,1328.69,0.95,3,bounce
