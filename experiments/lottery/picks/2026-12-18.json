@@ -590,7 +590,7 @@
       },
       "combined_score": 0.4673,
       "ret_945_close": null,
-      "ret_1d": null,
+      "ret_1d": 0.0,
       "ret_3d": null
     },
     {
@@ -1462,5 +1462,5 @@
     }
   ],
   "scored_at": "2026-12-18T16:10:05-05:00",
-  "backfilled_at": "2026-12-21T16:36:52-05:00"
+  "backfilled_at": "2026-12-22T21:00:15-05:00"
 }
