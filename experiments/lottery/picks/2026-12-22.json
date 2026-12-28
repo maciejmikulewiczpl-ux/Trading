@@ -36,7 +36,7 @@
       "combined_score": 0.623,
       "ret_945_close": -0.314,
       "ret_1d": -7.877,
-      "ret_3d": null
+      "ret_3d": 0.538
     },
     {
       "symbol": "AMAT",
@@ -65,7 +65,7 @@
       "combined_score": 0.271,
       "ret_945_close": 0.756,
       "ret_1d": 0.715,
-      "ret_3d": null
+      "ret_3d": 1.305
     },
     {
       "symbol": "AMD",
@@ -96,7 +96,7 @@
       "combined_score": 0.3174,
       "ret_945_close": 1.157,
       "ret_1d": 2.511,
-      "ret_3d": null
+      "ret_3d": 1.834
     },
     {
       "symbol": "ASML",
@@ -129,7 +129,7 @@
       "combined_score": 0.3215,
       "ret_945_close": 1.021,
       "ret_1d": 1.113,
-      "ret_3d": null
+      "ret_3d": 3.839
     },
     {
       "symbol": "ASTS",
@@ -167,7 +167,7 @@
       "combined_score": 0.7002,
       "ret_945_close": -1.831,
       "ret_1d": -5.146,
-      "ret_3d": null
+      "ret_3d": -11.985
     },
     {
       "symbol": "AVGO",
@@ -199,7 +199,7 @@
       "combined_score": 0.4605,
       "ret_945_close": 1.226,
       "ret_1d": 2.708,
-      "ret_3d": null
+      "ret_3d": 3.878
     },
     {
       "symbol": "AXP",
@@ -228,7 +228,7 @@
       "combined_score": 0.2083,
       "ret_945_close": 0.491,
       "ret_1d": 0.719,
-      "ret_3d": null
+      "ret_3d": 2.173
     },
     {
       "symbol": "BB",
@@ -263,7 +263,7 @@
       "combined_score": 0.7539,
       "ret_945_close": 0.384,
       "ret_1d": 0.458,
-      "ret_3d": null
+      "ret_3d": -0.267
     },
     {
       "symbol": "BIOA",
@@ -295,7 +295,7 @@
       "combined_score": 0.3636,
       "ret_945_close": -8.248,
       "ret_1d": -0.304,
-      "ret_3d": null
+      "ret_3d": 0.811
     },
     {
       "symbol": "CBOE",
@@ -324,7 +324,7 @@
       "combined_score": 0.3281,
       "ret_945_close": 0.487,
       "ret_1d": 0.288,
-      "ret_3d": null
+      "ret_3d": 0.977
     },
     {
       "symbol": "COHR",
@@ -355,7 +355,7 @@
       "combined_score": 0.5165,
       "ret_945_close": -1.411,
       "ret_1d": 5.305,
-      "ret_3d": null
+      "ret_3d": 1.361
     },
     {
       "symbol": "CRWD",
@@ -384,7 +384,7 @@
       "combined_score": 0.3494,
       "ret_945_close": 0.619,
       "ret_1d": 1.432,
-      "ret_3d": null
+      "ret_3d": 2.296
     },
     {
       "symbol": "DAL",
@@ -415,7 +415,7 @@
       "combined_score": 0.4871,
       "ret_945_close": 1.916,
       "ret_1d": 1.58,
-      "ret_3d": null
+      "ret_3d": 1.592
     },
     {
       "symbol": "DTE",
@@ -446,7 +446,7 @@
       "combined_score": 0.52,
       "ret_945_close": 0.443,
       "ret_1d": 0.987,
-      "ret_3d": null
+      "ret_3d": 1.996
     },
     {
       "symbol": "EOSE",
@@ -477,7 +477,7 @@
       "combined_score": null,
       "ret_945_close": -8.966,
       "ret_1d": 9.774,
-      "ret_3d": null
+      "ret_3d": 35.338
     },
     {
       "symbol": "ET",
@@ -508,7 +508,7 @@
       "combined_score": 0.2427,
       "ret_945_close": -0.285,
       "ret_1d": -0.13,
-      "ret_3d": null
+      "ret_3d": 1.743
     },
     {
       "symbol": "GILD",
@@ -539,7 +539,7 @@
       "combined_score": 0.4298,
       "ret_945_close": -0.388,
       "ret_1d": 0.279,
-      "ret_3d": null
+      "ret_3d": 2.52
     },
     {
       "symbol": "HACK",
@@ -570,7 +570,7 @@
       "combined_score": 0.567,
       "ret_945_close": 0.808,
       "ret_1d": 0.98,
-      "ret_3d": null
+      "ret_3d": 2.317
     },
     {
       "symbol": "INTC",
@@ -603,7 +603,7 @@
       "combined_score": 0.62,
       "ret_945_close": 1.771,
       "ret_1d": 1.899,
-      "ret_3d": null
+      "ret_3d": 2.778
     },
     {
       "symbol": "KDP",
@@ -632,7 +632,7 @@
       "combined_score": 0.2604,
       "ret_945_close": -0.696,
       "ret_1d": 1.067,
-      "ret_3d": null
+      "ret_3d": 1.676
     },
     {
       "symbol": "KMI",
@@ -661,7 +661,7 @@
       "combined_score": 0.7255,
       "ret_945_close": -0.135,
       "ret_1d": 0.947,
-      "ret_3d": null
+      "ret_3d": 1.488
     },
     {
       "symbol": "LOW",
@@ -690,7 +690,7 @@
       "combined_score": 0.2344,
       "ret_945_close": 0.226,
       "ret_1d": 0.646,
-      "ret_3d": null
+      "ret_3d": 1.396
     },
     {
       "symbol": "LRCX",
@@ -719,7 +719,7 @@
       "combined_score": 0.1194,
       "ret_945_close": 0.993,
       "ret_1d": 0.689,
-      "ret_3d": null
+      "ret_3d": 3.278
     },
     {
       "symbol": "MCO",
@@ -748,7 +748,7 @@
       "combined_score": 0.6022,
       "ret_945_close": -0.031,
       "ret_1d": 0.042,
-      "ret_3d": null
+      "ret_3d": 0.921
     },
     {
       "symbol": "META",
@@ -779,7 +779,7 @@
       "combined_score": 0.3147,
       "ret_945_close": 0.795,
       "ret_1d": -0.224,
-      "ret_3d": null
+      "ret_3d": -0.426
     },
     {
       "symbol": "MP",
@@ -810,7 +810,7 @@
       "combined_score": 0.7536,
       "ret_945_close": 3.54,
       "ret_1d": -1.873,
-      "ret_3d": null
+      "ret_3d": 3.073
     },
     {
       "symbol": "MSTR",
@@ -841,7 +841,7 @@
       "combined_score": 0.33,
       "ret_945_close": 4.139,
       "ret_1d": -0.195,
-      "ret_3d": null
+      "ret_3d": 3.438
     },
     {
       "symbol": "MU",
@@ -872,7 +872,7 @@
       "combined_score": 0.3753,
       "ret_945_close": 1.347,
       "ret_1d": -0.447,
-      "ret_3d": null
+      "ret_3d": -3.813
     },
     {
       "symbol": "NVDA",
@@ -903,7 +903,7 @@
       "combined_score": 0.5251,
       "ret_945_close": -0.491,
       "ret_1d": 4.321,
-      "ret_3d": null
+      "ret_3d": 5.148
     },
     {
       "symbol": "OMER",
@@ -932,7 +932,7 @@
       "combined_score": 0.2408,
       "ret_945_close": -1.735,
       "ret_1d": 0.916,
-      "ret_3d": null
+      "ret_3d": 0.948
     },
     {
       "symbol": "PLTR",
@@ -963,7 +963,7 @@
       "combined_score": 0.3742,
       "ret_945_close": 0.557,
       "ret_1d": 1.031,
-      "ret_3d": null
+      "ret_3d": 0.566
     },
     {
       "symbol": "QBTS",
@@ -995,7 +995,7 @@
       "combined_score": 0.3744,
       "ret_945_close": -5.117,
       "ret_1d": -4.373,
-      "ret_3d": null
+      "ret_3d": -6.88
     },
     {
       "symbol": "QQQ",
@@ -1027,7 +1027,7 @@
       "combined_score": 0.7086,
       "ret_945_close": 0.214,
       "ret_1d": 1.204,
-      "ret_3d": null
+      "ret_3d": 1.42
     },
     {
       "symbol": "RDDT",
@@ -1060,7 +1060,7 @@
       "combined_score": 0.4157,
       "ret_945_close": 2.398,
       "ret_1d": 1.099,
-      "ret_3d": null
+      "ret_3d": -1.857
     },
     {
       "symbol": "RF",
@@ -1091,7 +1091,7 @@
       "combined_score": null,
       "ret_945_close": 0.687,
       "ret_1d": 0.704,
-      "ret_3d": null
+      "ret_3d": 1.656
     },
     {
       "symbol": "SMH",
@@ -1123,7 +1123,7 @@
       "combined_score": 0.4688,
       "ret_945_close": 0.379,
       "ret_1d": 1.775,
-      "ret_3d": null
+      "ret_3d": 1.798
     },
     {
       "symbol": "SNDK",
@@ -1152,7 +1152,7 @@
       "combined_score": 0.4216,
       "ret_945_close": 1.4,
       "ret_1d": 1.123,
-      "ret_3d": null
+      "ret_3d": 1.552
     },
     {
       "symbol": "SOXS",
@@ -1184,7 +1184,7 @@
       "combined_score": 0.5749,
       "ret_945_close": -2.001,
       "ret_1d": -5.045,
-      "ret_3d": null
+      "ret_3d": -4.025
     },
     {
       "symbol": "SPCX",
@@ -1215,7 +1215,7 @@
       "combined_score": 0.5337,
       "ret_945_close": 0.91,
       "ret_1d": 3.047,
-      "ret_3d": null
+      "ret_3d": 2.741
     },
     {
       "symbol": "SPY",
@@ -1246,7 +1246,7 @@
       "combined_score": 0.4936,
       "ret_945_close": 0.132,
       "ret_1d": 0.804,
-      "ret_3d": null
+      "ret_3d": 1.374
     },
     {
       "symbol": "USO",
@@ -1277,7 +1277,7 @@
       "combined_score": 0.4231,
       "ret_945_close": 0.748,
       "ret_1d": -3.57,
-      "ret_3d": null
+      "ret_3d": -4.935
     },
     {
       "symbol": "VOYG",
@@ -1308,7 +1308,7 @@
       "combined_score": 0.559,
       "ret_945_close": 2.555,
       "ret_1d": 0.791,
-      "ret_3d": null
+      "ret_3d": -2.942
     },
     {
       "symbol": "WSM",
@@ -1337,7 +1337,7 @@
       "combined_score": 0.4062,
       "ret_945_close": -2.72,
       "ret_1d": 1.032,
-      "ret_3d": null
+      "ret_3d": -0.12
     },
     {
       "symbol": "XRX",
@@ -1368,9 +1368,9 @@
       "combined_score": null,
       "ret_945_close": 2.439,
       "ret_1d": -6.4,
-      "ret_3d": null
+      "ret_3d": 42.4
     }
   ],
   "scored_at": "2026-12-22T21:00:14-05:00",
-  "backfilled_at": "2026-12-25T16:10:09-05:00"
+  "backfilled_at": "2026-12-28T17:54:38-05:00"
 }
